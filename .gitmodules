@@ -1,0 +1,6 @@
+[submodule "third_party/HNSWMerger"]
+	path = third_party/HNSWMerger
+	url = https://github.com/Kimchuls/HNSWMerger.git
+[submodule "third_party/pg-fast-merging"]
+	path = third_party/pg-fast-merging
+	url = https://github.com/Mingle-2012/pg-fast-merging.git

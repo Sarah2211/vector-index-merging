@@ -1,0 +1,6 @@
+scenario:
+  id: C
+  name: unequal_size_strongly_separated
+  ratio: [0.9, 0.1]
+  distribution: strongly_separated
+  seed: 59403

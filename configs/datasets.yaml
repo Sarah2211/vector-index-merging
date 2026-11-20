@@ -1,0 +1,13 @@
+datasets:
+  sift1m:
+    base: datasets/raw/sift1m/sift_base.fvecs
+    queries: datasets/raw/sift1m/sift_query.fvecs
+    groundtruth: datasets/raw/sift1m/sift_groundtruth.ivecs
+    metric: l2
+    expected_dim: 128
+  glove:
+    base: datasets/raw/glove/glove_base_100d.fvecs
+    queries: datasets/raw/glove/glove_query_100d.fvecs
+    groundtruth: datasets/raw/glove/glove_groundtruth.ivecs
+    metric: cosine
+    expected_dim: 100

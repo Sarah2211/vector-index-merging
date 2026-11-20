@@ -1,0 +1,22 @@
+# These commands are intentionally unset until their exact invocation and
+# graph-export formats have been verified against the checked-out submodules.
+# Do not fill these with guessed commands.
+methods:
+  fgim:
+    enabled: true
+    executable: third_party/pg-fast-merging/build/test_merge_two_pg_indexes
+    build_command: "cmake -S third_party/pg-fast-merging -B third_party/pg-fast-merging/build"
+    note: "Requires independently built shard graph files and a validated graph export."
+  hnsw_merger:
+    enabled: true
+    executable: third_party/HNSWMerger/HNSW-Merger/exps
+    builder: third_party/HNSWMerger/HNSW-Merger/builds
+    supported_scenarios: [C]
+    supported_metric: l2
+    note: "Inspected builder is L2-only. External labels must be globally unique."
+  full_rebuild:
+    enabled: false
+    note: "Enable after selecting and pinning the common HNSW implementation/parameters."
+  incremental_insertion:
+    enabled: false
+    note: "Enable after selecting and pinning the common HNSW implementation/parameters."

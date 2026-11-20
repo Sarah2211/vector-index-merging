@@ -1,0 +1,6 @@
+scenario:
+  id: B
+  name: unequal_size_random
+  ratio: [0.9, 0.1]
+  distribution: random
+  seed: 59402
