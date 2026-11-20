@@ -1,0 +1,91 @@
+diff -ruN a/src/dataset.cpp b/src/dataset.cpp
+--- a/src/dataset.cpp	2026-11-20 01:03:23.000000000 -0600
++++ b/src/dataset.cpp	2026-11-20 03:36:34.894572611 -0600
+@@ -37,6 +37,7 @@
+             break;
+     }
+ 
++    dataset->distance_ = metric;  // [vector-index-merging patch 0003]
+     dataset->full_dataset_ = true;
+     dataset->visited_list_pool_ = VisitedListPool::getInstance(dataset->base_->size());
+ 
+@@ -73,6 +74,7 @@
+             break;
+     }
+ 
++    dataset->distance_ = metric;  // [vector-index-merging patch 0003]
+     dataset->full_dataset_ = true;
+     dataset->visited_list_pool_ = VisitedListPool::getInstance(dataset->base_->size());
+ 
+@@ -286,11 +288,19 @@
+     if (datasets.empty()) {
+         throw std::runtime_error("No dataset to merge");
+     }
++    // [vector-index-merging patch 0001] The upstream loop compared datasets[0]
++    // with itself on the first iteration (Matrix::belong is a pointer-equality
++    // test), so aggregate() always threw. Check every *distinct pair* for shared
++    // storage instead, then pick the first full dataset as the query/GT source.
++    for (size_t i = 0; i < datasets.size(); ++i) {
++        for (size_t j = i + 1; j < datasets.size(); ++j) {
++            if (datasets[i]->getBasePtr()->belong(datasets[j]->getBase())) {
++                throw std::runtime_error("Cannot merge datasets that are subsets of each other");
++            }
++        }
++    }
+     DatasetPtr base = datasets[0];
+     for (auto& dataset : datasets) {
+-        if (dataset->getBasePtr()->belong(base->getBase())) {
+-            throw std::runtime_error("Cannot merge datasets that are subsets of each other");
+-        }
+         if (dataset->full_dataset_) {
+             base = dataset;
+             break;
+diff -ruN a/src/fgim.cpp b/src/fgim.cpp
+--- a/src/fgim.cpp	2026-11-20 01:03:23.000000000 -0600
++++ b/src/fgim.cpp	2026-11-20 03:36:34.894133686 -0600
+@@ -59,6 +59,7 @@
+     if (maxIteration != -1) {
+         loadGraph(graph, latestFilePath, dataset_->getOracle());
+         start_iter_ = maxIteration + 1;
++        resumed_from_checkpoint_ = true;
+     }
+ }
+ 
+@@ -484,7 +485,7 @@
+     Timer timer;
+     timer.start();
+ 
+-    if (start_iter_ == 0) {
++    if (!resumed_from_checkpoint_) {  // [patch 0002]
+         logger << "Start merging index from scratch." << std::endl;
+         CrossQuery(indexes);
+     } else {
+diff -ruN a/src/include/fgim.h b/src/include/fgim.h
+--- a/src/include/fgim.h	2026-11-20 01:03:23.000000000 -0600
++++ b/src/include/fgim.h	2026-11-20 03:36:34.893940346 -0600
+@@ -26,6 +26,13 @@
+ 
+     size_t start_iter_{1};
+ 
++    // [vector-index-merging patch 0002] Upstream commit da7dd1e changed the
++    // default of start_iter_ from 0 to 1 but Combine() still used
++    // `start_iter_ == 0` to mean "fresh merge", so CrossQuery() was silently
++    // skipped and the merged base layer stayed empty. Track checkpoint
++    // resumption explicitly instead.
++    bool resumed_from_checkpoint_{false};
++
+     size_t max_index_size_{0};
+ 
+     //TODO we can support index_name_ for each index
+diff -ruN a/src/mgraph.cpp b/src/mgraph.cpp
+--- a/src/mgraph.cpp	2026-11-20 01:03:23.000000000 -0600
++++ b/src/mgraph.cpp	2026-11-20 03:36:34.894218607 -0600
+@@ -279,7 +279,7 @@
+     Timer timer;
+     timer.start();
+ 
+-    if (start_iter_ == 0) {
++    if (!resumed_from_checkpoint_) {  // [patch 0002]
+         logger << "Start merging index from scratch." << std::endl;
+         CrossQuery(indexes);
+     } else {

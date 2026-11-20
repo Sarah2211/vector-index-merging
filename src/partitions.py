@@ -217,3 +217,72 @@ def save_partition(out_dir, shard0, shard1, metadata):
     (out / "partition.json").write_text(
         json.dumps(metadata, indent=2)
     )
+
+
+def separation_diagnostics(base, shard0, shard1, groundtruth=None, sample_per_shard=1000,
+                           k=10, seed=0, log=None):
+    """Measure how separated two shards actually are.
+
+    The KMeans/projection partitioner only *intends* to separate the shards;
+    these numbers quantify the result so it can be reported, not assumed.
+
+    neighbour mixing: for a stratified sample of base points, the share of
+    each point's exact k nearest neighbours (excluding itself) that lie in the
+    *other* shard. Under a random partition the expected share for a shard-s
+    point is |other shard| / (n - 1); `mixing_ratio` = observed / expected
+    (1.0 = indistinguishable from random, 0.0 = no cross-shard neighbours).
+
+    query homes: share of queries whose true top-k neighbours are all in shard
+    0, all in shard 1, or split ("mixed"), from the exact ground truth.
+
+    geometry: distance between shard centroids divided by the mean RMS radius
+    of the shards (a scale-free separation index).
+    """
+    from .groundtruth import exact_topk
+
+    rng = np.random.default_rng(seed)
+    n = len(base)
+    lookup = np.empty(n, dtype=np.int8)
+    lookup[shard0] = 0
+    lookup[shard1] = 1
+    out = {"k": int(k)}
+
+    sizes = {0: len(shard0), 1: len(shard1)}
+    for s, ids in ((0, shard0), (1, shard1)):
+        m = min(sample_per_shard, len(ids))
+        pick = np.sort(rng.choice(ids, size=m, replace=False))
+        nn = exact_topk(base, np.asarray(base[pick]), k=k, metric="l2", exclude_self_ids=pick)
+        cross = (lookup[nn] != s).mean(axis=1)
+        expected = sizes[1 - s] / (n - 1)
+        out[f"shard{s}_sampled_points"] = int(m)
+        out[f"shard{s}_cross_neighbor_fraction"] = float(cross.mean())
+        out[f"shard{s}_cross_neighbor_fraction_random_expectation"] = float(expected)
+        out[f"shard{s}_mixing_ratio"] = float(cross.mean() / expected) if expected > 0 else None
+        out[f"shard{s}_points_with_any_cross_neighbor"] = float((cross > 0).mean())
+        if log:
+            log(f"    shard{s}: cross-neighbour share {cross.mean():.4f} "
+                f"(random expectation {expected:.4f})")
+
+    # Geometry on a sample (memmap-friendly).
+    def _sample_rows(ids, m=20000):
+        ids = ids if len(ids) <= m else np.sort(rng.choice(ids, size=m, replace=False))
+        return np.asarray(base[ids], dtype=np.float64)
+
+    x0, x1 = _sample_rows(shard0), _sample_rows(shard1)
+    c0, c1 = x0.mean(axis=0), x1.mean(axis=0)
+    r0 = np.sqrt(((x0 - c0) ** 2).sum(axis=1).mean())
+    r1 = np.sqrt(((x1 - c1) ** 2).sum(axis=1).mean())
+    dist = float(np.linalg.norm(c0 - c1))
+    out["centroid_distance"] = dist
+    out["shard0_rms_radius"] = float(r0)
+    out["shard1_rms_radius"] = float(r1)
+    out["separation_index"] = float(dist / ((r0 + r1) / 2)) if (r0 + r1) > 0 else None
+
+    if groundtruth is not None:
+        gt = np.asarray(groundtruth)[:, :k]
+        frac1 = (lookup[gt] == 1).mean(axis=1)
+        out["queries_home_shard0"] = float((frac1 == 0).mean())
+        out["queries_home_shard1"] = float((frac1 == 1).mean())
+        out["queries_mixed"] = float(((frac1 > 0) & (frac1 < 1)).mean())
+        out["mean_share_of_true_neighbors_in_shard1"] = float(frac1.mean())
+    return out

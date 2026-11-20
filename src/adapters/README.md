@@ -1,41 +1,28 @@
-# Algorithm adapter contract
+# Algorithm adapters
 
-Adapters must return result IDs in **original dataset row-ID space**.
+All methods run through two C++ drivers built from `cpp/` by `scripts/build_all.sh`:
 
-A validated adapter must implement:
-1. `build_shard_indexes(...)`
-2. `merge(...)` (for merge methods)
-3. `search(...)` returning an `n_queries x k` integer array and elapsed seconds
-4. `export_edges(...)` returning directed edges in original row-ID space
+| Method | Driver / mode | Algorithm code used |
+|---|---|---|
+| `fgim` | `vim_fgim --mode merge` | FGIM `hnsw::HNSW` per shard, then `MGraph::Combine` (patched copy of `third_party/pg-fast-merging`) |
+| `incremental_insertion` | `vim_fgim --mode insert` | FGIM `hnsw::HNSW` over shard 0, then `HNSW::partial_build` inserts shard 1 |
+| `full_rebuild` | `vim_fgim --mode rebuild` | FGIM `hnsw::HNSW::build` over all vectors |
+| `hnsw_merger` | `vim_hnswmerger --mode merge` | hnswlib build per shard, then upstream `hnswlib::HNSWMerger` (unmodified) |
+| `hnswlib_rebuild` (control) | `vim_hnswmerger --mode rebuild` | hnswlib build over all vectors |
 
-Do not infer original IDs from graph-local IDs. Export an explicit mapping.
+`drivers.py` builds the command lines from `configs/experiment.yaml`.
 
-## FGIM
+Driver contract (see `cpp/common/vim_common.h`):
+- inputs: `.fbin` vectors, `.i64bin` original row IDs per shard, `.fbin` queries
+- outputs, all in **original row-ID space**:
+  - `result.json` with stage timings (`null` when a stage does not apply),
+    per-ef search timings, parameters, peak RSS
+  - `search_ef<ef>.i64mat` top-k result IDs per query
+  - `graph_level0.csr` level-0 adjacency + entry point
 
-The inspected `test_merge_two_pg_indexes` command accepts:
-`<graph1> <base path1> <graph2> <base path2> <M> <metric> <output>`
-
-However, a valid end-to-end pipeline also needs a verified way to:
-- build and save each shard graph in the exact FGIM graph format;
-- write each shard's vectors in the corresponding expected format;
-- search the merged graph and export graph edges;
-- translate local graph IDs to original row IDs.
-
-The raw merge test constructs indexes internally, but its default split is not
-the experiment's controlled partition. Do not use it as-is for the study.
-
-## HNSW-Merger
-
-The inspected `build_index.cpp` accepts a config file containing:
-`dim`, `max_elements`, `nb`, `M`, `ef_construction`, `lrange`, `rrange`,
-`base_filepath`, and `index_path`.
-
-It builds an L2 index over `[lrange, rrange)` and uses the row number as the
-external label. The merge implementation uses external labels as lookup keys.
-For separately built shards, ensure labels are globally unique and preserve a
-separate mapping to original IDs. The inspected builder uses L2Space, so only
-use it with an L2 experiment unless the implementation is deliberately changed
-and revalidated.
-
-The experiment executable uses a different config parser from `build_index`.
-Do not pass one config format to the other.
+Why `insert` uses `partial_build` instead of `HNSW::add`: `HNSW::add()` grows
+the dataset but keeps the `VisitedListPool` sized for the original shard, so
+searches during insertion index past the end of the visited array. Using
+`partial_build` over the pre-aggregated `[shard0; shard1]` dataset runs the
+same `addPoint` insertion routine without that defect and without modifying
+upstream code.

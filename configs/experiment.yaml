@@ -1,0 +1,33 @@
+# Fixed experiment settings shared by every method. Record changes in your report.
+hnsw:
+  M: 32                 # max out-degree on upper layers; level 0 uses 2*M (both libraries)
+  ef_construction: 200  # FGIM upstream test default; used for all builds
+
+search:
+  k: 10                 # Recall@10
+  efs: [10, 20, 40, 60, 80, 100, 150, 200, 300, 400]   # search list size (FGIM "L", hnswlib "ef")
+  headline_ef: 100      # value reported in measurements.csv; curves keep every ef
+  repeats: 3            # timed passes over all queries; QPS uses the median
+  warmup_queries: 1000  # untimed warm-up queries before timing
+
+threads: 0              # build/merge threads; 0 = all CPUs available to the process. Search is always 1 thread.
+command_prefix: ""      # e.g. "numactl --cpunodebind=0 --membind=0" on a 2-socket node
+
+fgim:
+  sample_rate: 0.3      # upstream default
+
+hnsw_merger:
+  lambda: 4             # paper default for two-index merges
+  alpha: 1.05           # upstream default
+  seed: 100             # hnswlib level-generator seed (upstream default)
+
+groundtruth:
+  k: 100
+  check_queries: 100    # supplied ground truth is spot-checked against exact search
+
+separation:
+  sample_per_shard: 1000
+  k: 10
+
+outputs:
+  keep_graphs: false    # level-0 graph exports are large (~0.3 GB at 1M); metrics are kept either way

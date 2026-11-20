@@ -1,22 +1,44 @@
-# These commands are intentionally unset until their exact invocation and
-# graph-export formats have been verified against the checked-out submodules.
-# Do not fill these with guessed commands.
+# Method -> driver mapping. Drivers are built by scripts/build_all.sh into
+# build/cpp/. The approved method/scenario scope is also enforced in
+# src/runner.py (METHODS); keep the two in sync.
 methods:
   fgim:
     enabled: true
-    executable: third_party/pg-fast-merging/build/test_merge_two_pg_indexes
-    build_command: "cmake -S third_party/pg-fast-merging -B third_party/pg-fast-merging/build"
-    note: "Requires independently built shard graph files and a validated graph export."
+    driver: vim_fgim
+    mode: merge
+    scenarios: [A, B, C]
+    partition_dependent: true
+    role: merge_method
+    note: "FGIM MGraph::Combine over two independently built FGIM-library HNSW shard indexes (patched upstream; see patches/)."
   hnsw_merger:
     enabled: true
-    executable: third_party/HNSWMerger/HNSW-Merger/exps
-    builder: third_party/HNSWMerger/HNSW-Merger/builds
-    supported_scenarios: [C]
-    supported_metric: l2
-    note: "Inspected builder is L2-only. External labels must be globally unique."
+    driver: vim_hnswmerger
+    mode: merge
+    scenarios: [C]
+    partition_dependent: true
+    role: merge_method
+    note: "Upstream hnswlib::HNSWMerger (lambda, alpha from experiment.yaml); shard labels = original row IDs."
   full_rebuild:
-    enabled: false
-    note: "Enable after selecting and pinning the common HNSW implementation/parameters."
+    enabled: true
+    driver: vim_fgim
+    mode: rebuild
+    scenarios: [A, B, C]
+    partition_dependent: false
+    role: baseline
+    note: "FGIM-library HNSW over the complete dataset (built once per dataset, evaluated under each scenario's shard labels)."
   incremental_insertion:
-    enabled: false
-    note: "Enable after selecting and pinning the common HNSW implementation/parameters."
+    enabled: true
+    driver: vim_fgim
+    mode: insert
+    scenarios: [A, B, C]
+    partition_dependent: true
+    role: baseline
+    note: "FGIM-library HNSW over shard 0, then shard 1 inserted point by point with the native HNSW insertion routine."
+  hnswlib_rebuild:
+    enabled: true
+    driver: vim_hnswmerger
+    mode: rebuild
+    scenarios: [C]
+    partition_dependent: false
+    role: reference_control
+    note: "Supplementary control, not a compared method: hnswlib full rebuild, so HNSW-Merger can be judged against a rebuild in its own HNSW implementation."
