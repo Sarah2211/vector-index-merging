@@ -111,6 +111,14 @@ int main(int argc, char** argv) {
         const bool export_graph = a.integer("export-graph", 1) != 0;
         const float sample_rate = static_cast<float>(a.real("fgim-sample-rate", 0.3));
         const std::vector<int> efs = a.int_list("efs");
+        // Diagnostic: "hierarchical" (normal HNSW-style search, the default),
+        // "random" (level-0 search started from L random nodes, bypassing the
+        // upper layers) or "both". Used to test whether recall losses come from
+        // routing through the upper layers rather than from the base graph.
+        const std::string search_entry = a.str("search-entry", "hierarchical");
+        if (search_entry != "hierarchical" && search_entry != "random" && search_entry != "both") {
+            throw std::invalid_argument("--search-entry must be hierarchical, random or both");
+        }
         Log::setVerbose(a.integer("verbose", 0) != 0);
         omp_set_num_threads(threads);
 
@@ -207,33 +215,50 @@ int main(int argc, char** argv) {
         }
 
         // ------------------------------------------------------------ search
+        const HGraph& hg = mgraph ? mgraph->extractHGraph() : hnsw_index->extractHGraph();
         auto queries = vim::read_fbin(a.str("queries"));
         res.integer("num_queries", queries.n);
-        std::ostringstream search_json;
-        search_json << "[";
-        for (size_t e = 0; e < efs.size(); ++e) {
-            const int ef = efs[e];
-            auto search_fn = [&](int64_t qi, int L, int64_t* dst) {
-                auto r = index->search(queries.row(qi), static_cast<unsigned>(k), static_cast<unsigned>(L));
-                for (int j = 0; j < k; ++j) {
-                    dst[j] = (j < static_cast<int>(r.size()) && r[j].id >= 0) ? local2orig[r[j].id] : -1;
-                }
-            };
-            std::vector<int64_t> ids;
-            std::vector<double> elapsed;
-            vim::benchmark_search(queries, k, ef, repeats, warmup, search_fn, ids, elapsed);
-            vim::write_i64mat(vim::join_path(out_dir, "search_ef" + std::to_string(ef) + ".i64mat"),
-                              ids, queries.n, k);
-            vim::Json sj;
-            sj.integer("ef", ef);
-            sj.nums("elapsed_seconds", elapsed);
-            search_json << (e ? ", " : "") << sj.dump(6);
-        }
-        search_json << "]";
-        res.raw("search", search_json.str());
+        res.str("search_entry", search_entry);
+
+        // Level-0-only search from random entry points (diagnostic mode).
+        FlattenGraph level0_flat;
+        DatasetPtr search_ds = index->extractDataset();
+        if (search_entry != "hierarchical") level0_flat = FlattenGraph(hg[0]);
+
+        auto run_mode = [&](const std::string& mode, const std::string& prefix) {
+            std::ostringstream js;
+            js << "[";
+            for (size_t e = 0; e < efs.size(); ++e) {
+                const int ef = efs[e];
+                auto search_fn = [&](int64_t qi, int L, int64_t* dst) {
+                    Neighbors r;
+                    if (mode == "hierarchical") {
+                        r = index->search(queries.row(qi), static_cast<unsigned>(k), static_cast<unsigned>(L));
+                    } else {
+                        r = graph::search(search_ds->getOracle().get(), search_ds->getVisitedListPool().get(),
+                                          level0_flat, queries.row(qi), k, L, -1);
+                    }
+                    for (int j = 0; j < k; ++j) {
+                        dst[j] = (j < static_cast<int>(r.size()) && r[j].id >= 0) ? local2orig[r[j].id] : -1;
+                    }
+                };
+                std::vector<int64_t> ids;
+                std::vector<double> elapsed;
+                vim::benchmark_search(queries, k, ef, repeats, warmup, search_fn, ids, elapsed);
+                vim::write_i64mat(vim::join_path(out_dir, prefix + std::to_string(ef) + ".i64mat"),
+                                  ids, queries.n, k);
+                vim::Json sj;
+                sj.integer("ef", ef);
+                sj.nums("elapsed_seconds", elapsed);
+                js << (e ? ", " : "") << sj.dump(6);
+            }
+            js << "]";
+            return js.str();
+        };
+        if (search_entry != "random") res.raw("search", run_mode("hierarchical", "search_ef"));
+        if (search_entry != "hierarchical") res.raw("search_random_entry", run_mode("random", "search_random_ef"));
 
         // ------------------------------------------------------------- graph
-        const HGraph& hg = mgraph ? mgraph->extractHGraph() : hnsw_index->extractHGraph();
         const uint32_t entry = mgraph ? mgraph->enter_point_ : hnsw_index->enter_point_;
         res.raw("nodes_with_edges_per_level", level_sizes_json(hg));
         res.integer("entry_point_original_id", local2orig.at(entry));

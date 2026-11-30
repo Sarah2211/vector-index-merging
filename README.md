@@ -1,6 +1,6 @@
 # Shard Heterogeneity and Distribution Separation in Graph-Based Vector Index Merging
 
-Experiment implementation for the CS 594/597 Vector Databases project.
+Experiment implementation for the CS 597 Vector Databases project (Sarah Syeda).
 
 **Research question.** How do shard-size imbalance and vector-distribution
 heterogeneity affect the quality, efficiency and cross-shard connectivity of
@@ -11,32 +11,84 @@ Merging methods studied: **FGIM** (Wu et al., SIGMOD 2026) and **HNSW-Merger**
 (Jin et al., SIGMOD 2026), against **full HNSW rebuild** and **incremental
 insertion** baselines.
 
-**Phase 1 (current): SIFT1M only.** SIFT1M is the one dataset both papers'
-code supports at this scale, it ships with exact L2 ground truth, and L2 is
-native to every method, so no metric conversion is involved. GloVe-100 stays
-fully supported as Phase 2 (see "Adding GloVe later"); nothing in the code has
-to change to add it.
+**Scope: SIFT1M.** SIFT1M is the one dataset both papers' code supports at
+this scale, it ships with exact L2 ground truth, and L2 is native to every
+method. GloVe-100 is implemented in the pipeline but **deferred** (not run);
+see "GloVe (deferred)".
 
-## Status
+## Status (as of Nov 29, 2026)
 
-| Component | Implemented | Compiled | Executed (synthetic smoke data) | Experimentally validated (SIFT1M / GloVe) |
-|---|---|---|---|---|
-| SIFT1M runbook (`scripts/run_sift1m.sh`: build, download, check, prepare, pilot, full run, report) | yes | n/a | yes (on a fake SIFT-format archive) | **not yet run** |
-| Data preparation, partitions A/B/C, separation diagnostics | yes | n/a | yes | **not yet run** |
-| FGIM merge (`vim_fgim --mode merge`) | yes | yes | yes | **not yet run** |
-| HNSW-Merger merge (`vim_hnswmerger --mode merge`) | yes | yes | yes | **not yet run** |
-| Full rebuild (`vim_fgim --mode rebuild`) | yes | yes | yes | **not yet run** |
-| Incremental insertion (`vim_fgim --mode insert`) | yes | yes | yes | **not yet run** |
-| hnswlib rebuild control (`vim_hnswmerger --mode rebuild`) | yes | yes | yes | **not yet run** |
-| Shared evaluation (Recall@10, QPS, connectivity, reachability) | yes | n/a | yes | **not yet run** |
-| Report generator (tables, plots, scenario effects) | yes | n/a | yes | **not yet run** |
-| Unit + driver integration tests | 18 tests | n/a | pass | n/a |
+| Component | Implemented | Tested | Run on SIFT1M (Chameleon) |
+|---|---|---|---|
+| Data preparation, partitions A/B/C, measured separation | yes | yes | **done** (Nov 20) |
+| FGIM merge (patched upstream, `vim_fgim --mode merge`) | yes | yes | **done**: A, B, C |
+| HNSW-Merger merge (upstream, `vim_hnswmerger --mode merge`) | yes | yes | **done**: C |
+| Full rebuild (`vim_fgim --mode rebuild`) | yes | yes | **done**: A, B, C |
+| Incremental insertion (`vim_fgim --mode insert`) | yes | yes | **done**: A, B, C |
+| hnswlib rebuild control (`vim_hnswmerger --mode rebuild`) | yes | yes | **done**: C |
+| Evaluation (Recall@10, QPS, per-shard recall, connectivity, reachability) | yes | yes | **done** |
+| Report generator (tables, figures, scenario effects) | yes | yes | **done**: `results/report/report.md` |
+| 50k pilot | yes | yes | **done**: `results/report_pilot_n50000/report.md` |
+| FGIM routing diagnostic (`scripts/diagnose_fgim_routing.py`) | yes | on synthetic data | **not yet run** |
+| Repeat runs (`scripts/run_repeats.sh`, `scripts/aggregate_repeats.py`) | yes | on test data | **not yet run** (one run per configuration so far) |
+| GloVe-100 | yes (pipeline) | on synthetic cosine data | **deferred** |
+| Unit + driver integration tests | 18 tests | pass | n/a |
 
-Compiled and executed with GCC 13.3 / CMake 3.28 / OpenMP 4.5 on Ubuntu 24.04
-(the same toolchain as the Chameleon node). SIFT1M was **not** reachable from
-the build environment, so no research results exist yet; see
-`docs/SMOKE_TEST.md` for what was executed and `docs/IMPLEMENTATION_NOTES.md`
-for the upstream defects that were found and fixed.
+Hardware for the SIFT1M run: Chameleon CHI@TACC `compute_gigaio` node, Intel
+Xeon Platinum 8380, 160 threads, 251 GiB RAM, 40 build threads pinned to one
+NUMA node, single-thread search. Upstream defects found and fixed:
+`docs/IMPLEMENTATION_NOTES.md`.
+
+## Results so far (SIFT1M, one run per configuration)
+
+Full report: `results/report/report.md` (figures in `results/report/figures/`).
+
+**Measured separation.** Share of a point's 10 nearest neighbours in the
+*other* shard (shard 1), against what a random split would give:
+A 0.7% (random 50%), B 90.4% (random 90%), C 14.7% (random 90%). A and C are
+strongly separated, B is random, as designed.
+
+**Recall@10 at ef=100**
+
+| Method | A: 50:50 separated | B: 90:10 random | C: 90:10 separated |
+|---|---|---|---|
+| Full rebuild | 0.988 | 0.988 | 0.988 |
+| Incremental insertion | 0.987 | 0.988 | 0.988 |
+| FGIM | **0.956** | 0.989 | 0.987 |
+| HNSW-Merger | not in scope | not in scope | 0.991 (hnswlib rebuild: 0.992) |
+
+**Findings**
+1. **FGIM loses recall only on equal-sized separated shards (A).** It is 3.1
+   points below the rebuild, and its recall/QPS curve levels off near 0.97
+   even at ef=400 (the rebuild reaches 0.998). The loss is on queries whose true
+   neighbours are in shard 1 (0.919 vs 0.985); shard-0 queries are fine (0.991).
+   Every node is reachable, and FGIM has more cross-shard edges than the
+   rebuild, so the suspected cause is routing through the upper layers that
+   FGIM rebuilds during the merge. `scripts/diagnose_fgim_routing.py` tests this.
+2. **Imbalance alone (B) and imbalance plus separation (C) cost no recall** for
+   any method on SIFT1M (all within about 0.001 of their rebuild).
+3. **Cross-shard edge count does not predict recall.** HNSW-Merger keeps
+   recall in C with 0.35x the rebuild's cross-shard edges; FGIM in A loses
+   recall with 1.35x.
+4. **Cost.** FGIM merge time is about 7.5 s in every scenario (it processes
+   both shards fully). Incremental insertion cost follows the inserted shard
+   size (7.0 s for 500k, 1.6 s for 100k), so at 90:10 it was the cheapest
+   option. HNSW-Merger merged in 2.5 s, 71x faster than its own hnswlib
+   rebuild. Full rebuild (FGIM library): 16.9 s.
+5. **Scale matters.** On the 50k pilot every method reached about 0.998, and the
+   FGIM effect in A did not appear.
+
+**Caveats.** One run per configuration (the FGIM gap in A is about 30x the
+spread between the other methods, but repeats are still needed); two HNSW
+implementations (compare HNSW-Merger with its own hnswlib rebuild); the
+hnswlib builds include an upstream distance counter that slows them down.
+
+## What is left
+
+1. Run the FGIM routing diagnostic (section "Diagnostic: FGIM routing").
+2. Repeat the study (section "Repeat runs") and report mean ± std.
+3. Commit before running, so `run.json` records a clean commit (the Nov 20
+   run was from commit `3fd1a49063` with uncommitted changes).
 
 ## Quick start: the SIFT1M study (Chameleon node)
 
@@ -167,9 +219,38 @@ plus the 161 MB archive (delete `datasets/raw/_downloads/` afterwards).
 Level-0 graph exports (about 0.3 GB each) are deleted after their metrics are
 computed unless `keep_graphs: true`.
 
-## Adding GloVe later (Phase 2)
+## Diagnostic: FGIM routing
 
-Everything is already in place; no code changes are needed.
+```bash
+VIM_THREADS=40 VIM_COMMAND_PREFIX="numactl --cpunodebind=0 --membind=0" \
+  python scripts/diagnose_fgim_routing.py --dataset sift1m --scenarios A,B,C
+```
+
+Reruns FGIM per scenario with the shards in normal and swapped merge order,
+searches each merged graph twice (normal search through the upper layers, and
+level-0 search from random start nodes), uses the full rebuild as a control,
+and reports Recall@10 by query group plus the shard of the entry point.
+Output: `results/diagnostics/fgim_routing_sift1m.md`. It does not touch
+`measurements.csv`. Needs the rebuilt `vim_fgim` (run `scripts/build_all.sh`
+after pulling).
+
+## Repeat runs
+
+```bash
+REPEATS=2 VIM_THREADS=40 VIM_COMMAND_PREFIX="numactl --cpunodebind=0 --membind=0" scripts/run_repeats.sh
+```
+
+Keeps the existing results as `results/repeats/run1`, runs the whole study
+`REPEATS` more times, stores each run under `results/repeats/run<i>/` (with
+`HOST.txt`), then writes `results/repeats/summary_sift1m.md` with mean ± std.
+Recall and connectivity can be combined across nodes; times and QPS only
+across runs on the same node type (`python scripts/aggregate_repeats.py --runs run2 run3`).
+
+## GloVe (deferred)
+
+GloVe-100 is not part of the current results. Everything needed is in place if
+it is added later:
+
 
 1. `scripts/download_datasets.sh glove` downloads the SSG copy
    (`http://downloads.zjulearning.org.cn/data/glove-100.tar.gz`, 424 MB,
@@ -291,7 +372,8 @@ CPU, RAM, compiler and submodule commits, and environment overrides.
 ```text
 cpp/                      C++ drivers (vim_fgim, vim_hnswmerger) + CMake
 patches/pg-fast-merging/  FGIM fixes applied to the build copy
-scripts/                  run_sift1m.sh (Phase 1 runbook), build_all.sh, download_datasets.sh, organize_dataset.py,
+scripts/                  run_sift1m.sh (main runbook), diagnose_fgim_routing.py, run_repeats.sh,
+                          aggregate_repeats.py, build_all.sh, download_datasets.sh, organize_dataset.py,
                           convert_hdf5.py, run_full_experiment.sh
 src/                      Python harness (cli, datasets, partitions, experiment, evaluation, analysis)
 configs/                  datasets.yaml, methods.yaml, experiment.yaml, scenario_*.yaml
