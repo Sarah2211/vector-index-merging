@@ -1,0 +1,64 @@
+--- a/hnswalg.h
++++ b/hnswalg.h
+@@ -110,7 +110,29 @@
+     std::mutex deleted_elements_lock;              // lock for deleted_elements
+     std::unordered_set<tableint> deleted_elements; // contains internal ids of deleted elements
+ 
+-    inline static std::atomic<uint64_t> s_fstdist_calls{0};
++    // VIM timing patch: the upstream global atomic counter (one contended
++    // fetch_add per distance call) is replaced by one cache-line-aligned slot
++    // per thread. The owning thread does a relaxed load + store (plain mov on
++    // x86); readers sum all slots. Read and reset only while no other thread
++    // is computing distances (between phases).
++    struct alignas(64) VimDistSlot { std::atomic<uint64_t> n{0}; };
++    static std::mutex &vim_slot_mutex_() { static std::mutex m; return m; }
++    static std::vector<VimDistSlot *> &vim_slots_() { static std::vector<VimDistSlot *> v; return v; }
++    static VimDistSlot *vim_register_slot_() {
++        VimDistSlot *s = new VimDistSlot();  // never freed: threads of OpenMP pools persist
++        std::lock_guard<std::mutex> g(vim_slot_mutex_());
++        vim_slots_().push_back(s);
++        return s;
++    }
++    static inline VimDistSlot *vim_my_slot_() {
++        static thread_local VimDistSlot *slot = nullptr;
++        if (__builtin_expect(slot == nullptr, 0)) slot = vim_register_slot_();
++        return slot;
++    }
++    static inline void vim_count_dist_() {
++        VimDistSlot *slot = vim_my_slot_();
++        slot->n.store(slot->n.load(std::memory_order_relaxed) + 1, std::memory_order_relaxed);
++    }
+     using DistFn = DISTFUNC<dist_t>;
+     inline static DistFn s_real_fn_fallback = nullptr;
+     DistFn real_fstdistfunc_{nullptr};
+@@ -123,7 +145,7 @@
+     } count_param_{};
+ 
+     static float fstdistfunc_wrapper(const void *a, const void *b, const void *param) {
+-        s_fstdist_calls.fetch_add(1, std::memory_order_relaxed);
++        vim_count_dist_();
+         const auto *p = static_cast<const CountParam *>(param);
+         const bool wrapped = (p != nullptr) && (p->magic == HNSW_DIST_MAGIC);
+ 
+@@ -134,10 +156,19 @@
+         }
+     }
+     static void reset_dist_call_counter() {
+-        s_fstdist_calls.store(0, std::memory_order_relaxed);
++        std::lock_guard<std::mutex> g(vim_slot_mutex_());
++        for (VimDistSlot *s : vim_slots_()) s->n.store(0, std::memory_order_relaxed);
+     }
+     static uint64_t get_dist_call_counter() {
+-        return s_fstdist_calls.load(std::memory_order_relaxed);
++        std::lock_guard<std::mutex> g(vim_slot_mutex_());
++        uint64_t total = 0;
++        for (VimDistSlot *s : vim_slots_()) total += s->n.load(std::memory_order_relaxed);
++        return total;
++    }
++    // Counter of the calling thread only (for per-search NDC inside one thread:
++    // read before and after a search in the same thread and subtract).
++    static uint64_t get_thread_dist_call_counter() {
++        return vim_my_slot_()->n.load(std::memory_order_relaxed);
+     }
+     inline void install_dist_wrapper_() {
+         // Save originals (current fstdistfunc_/dist_func_param_ come from SpaceInterface)

@@ -7,6 +7,9 @@ project(vector_index_merging_drivers CXX)
 set(FGIM_SOURCE_DIR "" CACHE PATH "Patched copy of pg-fast-merging")
 set(HNSWMERGER_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../third_party/HNSWMerger/HNSW-Merger"
     CACHE PATH "HNSW-Merger header directory")
+# Unpatched upstream headers: only for vim_hnswmerger_orig (the check that the
+# timing patch leaves HNSW-Merger's recall unchanged). Never used for timing.
+set(HNSWMERGER_ORIG_DIR "" CACHE PATH "Unpatched HNSW-Merger headers (optional)")
 option(VIM_NATIVE "Compile with -march=native (recommended on the benchmark host)" ON)
 
 if (NOT FGIM_SOURCE_DIR OR NOT EXISTS "${FGIM_SOURCE_DIR}/src/fgim.cpp")
@@ -47,4 +50,19 @@ target_compile_options(vim_hnswmerger PRIVATE -O3 ${ARCH_FLAGS}
                        -Wno-write-strings -Wno-unused-result -Wno-format)
 target_link_libraries(vim_hnswmerger PRIVATE OpenMP::OpenMP_CXX)
 
-install(TARGETS vim_fgim vim_hnswmerger RUNTIME DESTINATION bin)
+if (HNSWMERGER_ORIG_DIR AND EXISTS "${HNSWMERGER_ORIG_DIR}/extension.h")
+    add_executable(vim_hnswmerger_orig hnswmerger_driver.cpp)
+    target_include_directories(vim_hnswmerger_orig PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${HNSWMERGER_ORIG_DIR}")
+    target_compile_options(vim_hnswmerger_orig PRIVATE -O3 ${ARCH_FLAGS}
+                           -Wno-write-strings -Wno-unused-result -Wno-format)
+    target_link_libraries(vim_hnswmerger_orig PRIVATE OpenMP::OpenMP_CXX)
+endif ()
+
+# All hnswlib methods for the new plan (RNSM, CM, HNSW-Merger, rebuild, shard builds)
+# on the one timing copy of hnswlib.
+add_executable(vim_rnsm rnsm_driver.cpp)
+target_include_directories(vim_rnsm PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}" "${HNSWMERGER_DIR}")
+target_compile_options(vim_rnsm PRIVATE -O3 ${ARCH_FLAGS} -Wno-write-strings -Wno-unused-result -Wno-format)
+target_link_libraries(vim_rnsm PRIVATE OpenMP::OpenMP_CXX)
+
+install(TARGETS vim_fgim vim_hnswmerger vim_rnsm RUNTIME DESTINATION bin)

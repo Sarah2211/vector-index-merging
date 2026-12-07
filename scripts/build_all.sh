@@ -10,7 +10,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 NATIVE=ON
-JOBS="$(nproc 2>/dev/null || echo 4)"
+JOBS="$(nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)"
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --no-native) NATIVE=OFF; shift ;;
@@ -39,18 +39,31 @@ for p in "$ROOT"/patches/pg-fast-merging/*.patch; do
   patch -s -p1 -d "$PATCHED" < "$p"
 done
 
+# One timing copy of hnswlib (HNSW-Merger's headers) for every hnswlib method:
+# the global atomic distance counter is replaced by thread-local counters.
+HNSWLIB_PATCHED="$ROOT/build/patched/hnswlib"
+echo "==> Preparing patched hnswlib copy in $HNSWLIB_PATCHED"
+rm -rf "$HNSWLIB_PATCHED"
+mkdir -p "$HNSWLIB_PATCHED"
+cp "$HNSWM_SRC"/*.h "$HNSWM_SRC"/*.hpp "$HNSWLIB_PATCHED"/ 2>/dev/null || cp "$HNSWM_SRC"/*.h "$HNSWLIB_PATCHED"/
+for p in "$ROOT"/patches/hnswlib/*.patch; do
+  echo "    applying $(basename "$p")"
+  patch -s -p1 -d "$HNSWLIB_PATCHED" < "$p"
+done
+
 echo "==> Configuring cpp/ (native=$NATIVE)"
 cmake -S "$ROOT/cpp" -B "$ROOT/build/cpp" \
   -DCMAKE_BUILD_TYPE=Release \
   -DFGIM_SOURCE_DIR="$PATCHED" \
-  -DHNSWMERGER_DIR="$HNSWM_SRC" \
+  -DHNSWMERGER_DIR="$HNSWLIB_PATCHED" \
+  -DHNSWMERGER_ORIG_DIR="$HNSWM_SRC" \
   -DVIM_NATIVE="$NATIVE"
 
 echo "==> Building with $JOBS jobs"
 cmake --build "$ROOT/build/cpp" -j "$JOBS"
 
 echo "==> Built:"
-ls -l "$ROOT/build/cpp/vim_fgim" "$ROOT/build/cpp/vim_hnswmerger"
+ls -l "$ROOT/build/cpp/vim_fgim" "$ROOT/build/cpp/vim_hnswmerger" "$ROOT/build/cpp/vim_hnswmerger_orig" "$ROOT/build/cpp/vim_rnsm"
 
 # Record toolchain info for reproducibility.
 {
@@ -60,6 +73,6 @@ ls -l "$ROOT/build/cpp/vim_fgim" "$ROOT/build/cpp/vim_hnswmerger"
   echo "native: $NATIVE"
   echo "fgim_submodule_commit: $(git -C "$FGIM_SRC" rev-parse HEAD 2>/dev/null || echo unknown)"
   echo "hnswmerger_submodule_commit: $(git -C "$ROOT/third_party/HNSWMerger" rev-parse HEAD 2>/dev/null || echo unknown)"
-  echo "patches:"; for p in "$ROOT"/patches/pg-fast-merging/*.patch; do echo "  - $(basename "$p") sha256=$(sha256sum "$p" | cut -d' ' -f1)"; done
+  echo "patches:"; for p in "$ROOT"/patches/pg-fast-merging/*.patch "$ROOT"/patches/hnswlib/*.patch; do echo "  - $(basename "$p") sha256=$( (sha256sum "$p" 2>/dev/null || shasum -a 256 "$p") | cut -d' ' -f1)"; done
 } > "$ROOT/build/BUILD_INFO.txt"
 echo "==> Wrote build/BUILD_INFO.txt"
