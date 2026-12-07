@@ -1,0 +1,34 @@
+[
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnswlib_rebuild",
+  "params": "",
+  "repeat": 1,
+  "keep_graph": true
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "fgim_rebuild",
+  "params": "",
+  "repeat": 1,
+  "keep_graph": true
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "hnswlib_rebuild",
+  "params": "",
+  "repeat": 1,
+  "keep_graph": true
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "fgim_rebuild",
+  "params": "",
+  "repeat": 1,
+  "keep_graph": true
+ }
+]

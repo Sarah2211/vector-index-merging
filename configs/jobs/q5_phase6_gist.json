@@ -1,0 +1,938 @@
+[
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/R50_K30/live.fbin",
+   "ids": "work/gist1m/del/R50_K30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/S50_K30/live.fbin",
+   "ids": "work/gist1m/del/S50_K30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/S90_K30/live.fbin",
+   "ids": "work/gist1m/del/S90_K30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/S50_B30/live.fbin",
+   "ids": "work/gist1m/del/S50_B30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/S90_B30/live.fbin",
+   "ids": "work/gist1m/del/S90_B30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/R50_U30/live.fbin",
+   "ids": "work/gist1m/del/R50_U30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/S50_U30/live.fbin",
+   "ids": "work/gist1m/del/S50_U30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "rebuild_live",
+  "params": "",
+  "extra": {
+   "base": "work/gist1m/del/S90_U30/live.fbin",
+   "ids": "work/gist1m/del/S90_U30/live_ids.i64bin"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "tomb",
+  "params": "efN=200,efL=64,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "tomb_hm",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "lucene",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "lucene"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "consolidate",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "pre": "consolidate"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm_nr",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/gist1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/gist1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": false,
+  "method": "drnsm_bud",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "3"
+  }
+ }
+]

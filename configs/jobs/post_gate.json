@@ -1,0 +1,82 @@
+[
+ {
+  "dataset": "sift1m",
+  "pid": "R90",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R99",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S99",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X90",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X99",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R90",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X90",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1,repair-min-small-share=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  },
+  "force": true
+ }
+]

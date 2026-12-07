@@ -1,0 +1,338 @@
+[
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.95",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.95",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=global,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=global,efl-q=0.95",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=global,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=global,efl-q=0.95",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.95",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=global,efl-q=0.95",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1",
+  "seed": 100,
+  "repeat": 0
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 100,
+  "repeat": 0
+ }
+]

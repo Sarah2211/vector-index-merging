@@ -1,0 +1,1301 @@
+[
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/S50/B30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S50/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "delete_pattern": "B",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/S50/B50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S50/B50/deleted.i64bin",
+  "tag_suffix": "_B50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/S90/B30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S90/B30/deleted.i64bin",
+  "tag_suffix": "_B30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "delete_pattern": "B",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/S90/B50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S90/B50/deleted.i64bin",
+  "tag_suffix": "_B50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/R50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/R50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/S50/K30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S50/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/S90/K30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S90/K30/deleted.i64bin",
+  "tag_suffix": "_K30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "delete_pattern": "K",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/R50/K50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/R50/K50/deleted.i64bin",
+  "tag_suffix": "_K50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "delete_pattern": "K",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/S50/K50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S50/K50/deleted.i64bin",
+  "tag_suffix": "_K50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "delete_pattern": "K",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/S90/K50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S90/K50/deleted.i64bin",
+  "tag_suffix": "_K50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/R50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/R50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/S50/U30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S50/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 30,
+  "gt_file": "datasets/deletions/sift1m/S90/U30/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S90/U30/deleted.i64bin",
+  "tag_suffix": "_U30",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "delete_pattern": "U",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/R50/U50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/R50/U50/deleted.i64bin",
+  "tag_suffix": "_U50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "delete_pattern": "U",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/S50/U50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S50/U50/deleted.i64bin",
+  "tag_suffix": "_U50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "delete_pattern": "U",
+  "delete_rate": 50,
+  "gt_file": "datasets/deletions/sift1m/S90/U50/gt_live.npy",
+  "deleted": "datasets/deletions/sift1m/S90/U50/deleted.i64bin",
+  "tag_suffix": "_U50",
+  "keep_graph": true,
+  "method": "drnsm_nr",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "del-mode": "drnsm",
+   "route-deleted": "0"
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=200,efL=128,krev=3,kplus=20"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=200,efL=256,krev=3,kplus=20"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "fgim",
+  "params": "sample_rate=0.3"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "fgim_rebuild"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=8,alpha=1.05"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=16,alpha=1.05"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=32,alpha=1.05"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=64,alpha=1.05"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=8,alpha=1.05"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=16,alpha=1.05"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=32,alpha=1.05"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=64,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=8,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=16,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=32,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=64,alpha=1.05"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=8,alpha=1.05"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=16,alpha=1.05"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=32,alpha=1.05"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=64,alpha=1.05"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=64"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=128"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=200"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=64"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=128"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=200"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=64"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=128"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=200"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=32"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=48"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=32"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=48"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=32"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=48"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=32"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=48"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=32"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=48"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=32"
+ },
+ {
+  "dataset": "glove100",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=48"
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 101,
+  "repeat": 1
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99",
+  "seed": 102,
+  "repeat": 2
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "hnswlib_rebuild",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnswlib_rebuild",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "fgim_rebuild",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "fgim_rebuild",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=200",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R50",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R70",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R90",
+  "method": "cm",
+  "params": "efN=200",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R70",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R90",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R70",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R90",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R70",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R90",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R70",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R90",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R90",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=200",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R90",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R90",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R90",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R90",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S50",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R99",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "method": "cm",
+  "params": "efN=200",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R99",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R99",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R99",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "R99",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "S90",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X50",
+  "method": "cm",
+  "params": "efN=200",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X50",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X50",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S50",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": true
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X50",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S70",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X90",
+  "method": "cm",
+  "params": "efN=200",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S70",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X90",
+  "method": "rnsm",
+  "params": "efN=200,efL=64,krev=3,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S70",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X90",
+  "method": "rnsm_pa",
+  "params": "efN=200,efL=64,krev=3,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S70",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X90",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S70",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "X90",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S90",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": true
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S99",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S99",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S99",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S99",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "S99",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X50",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X50",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X50",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X70",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X70",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X70",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X70",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X70",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X90",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X90",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X90",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X90",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X90",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X99",
+  "method": "cm",
+  "params": "efN=128",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X99",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X99",
+  "method": "rnsm_pa",
+  "params": "efN=128,efL=64,krev=5,kplus=20,efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X99",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05",
+  "keep_graph": false
+ },
+ {
+  "dataset": "sift1m",
+  "pid": "X99",
+  "method": "fgim",
+  "params": "sample_rate=0.3",
+  "keep_graph": false
+ }
+]

@@ -1,0 +1,316 @@
+[
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=64",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=128",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=200",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=64",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=128",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "cm",
+  "params": "efN=200",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=8,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=8,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=8,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=16,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=16,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=16,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=32,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=32,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=32,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=8,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=8,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=8,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=16,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=16,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=16,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=32,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=32,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=32,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=3,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=5,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "rnsm",
+  "params": "efN=128,efL=64,krev=7,kplus=20",
+  "extra": {
+   "gt-sample": 2000
+  }
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnswlib_rebuild"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "fgim",
+  "params": "sample_rate=0.3"
+ },
+ {
+  "dataset": "gist1m",
+  "pid": "R50",
+  "method": "fgim_rebuild"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnswlib_rebuild"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "hnsw_merger",
+  "params": "lambda=4,alpha=1.05"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "fgim",
+  "params": "sample_rate=0.3"
+ },
+ {
+  "dataset": "deep1m",
+  "pid": "R50",
+  "method": "fgim_rebuild"
+ }
+]
