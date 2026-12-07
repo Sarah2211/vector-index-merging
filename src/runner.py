@@ -1,6 +1,7 @@
 """Approved method/scenario scope and CSV helpers."""
 from pathlib import Path
 import csv
+import os
 
 import yaml
 
@@ -46,8 +47,10 @@ def upsert_rows(path, rows, key_fields, fieldnames):
         for k in r:
             if k not in all_fields:
                 all_fields.append(k)
-    with path.open("w", newline="") as f:
+    tmp = path.with_name(path.name + f".tmp{os.getpid()}")  # write then rename: a killed writer never truncates
+    with tmp.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=all_fields, extrasaction="ignore")
         w.writeheader()
         for r in kept + list(rows):
             w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in all_fields})
+    os.replace(tmp, path)
