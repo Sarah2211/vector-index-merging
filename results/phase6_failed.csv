@@ -1,0 +1,7 @@
+log,time,pid,pattern,rate,method,returncode,cause,stage_at_kill
+q_phase4_6.log,06:15:00,S50,B,50,tomb_hm,-9,30-min cap (watchdog),merge
+q_phase4_6.log,06:38:44,S50,B,50,drnsm,-9,30-min cap (watchdog),merge
+q_phase4_6.log,06:38:47,S90,B,50,tomb_hm,-11,segfault,
+q_phase4_6.log,06:59:47,S90,B,50,tomb,-9,30-min cap (watchdog),search (1 of 8 ef values done)
+q_phase4_6.log,07:09:08,S90,B,50,lucene,-9,30-min cap (watchdog),search (5 of 8 ef values done)
+q_phase4_6.log,07:29:51,S90,B,50,consolidate,-9,30-min cap (watchdog),search (5 of 8 ef values done)

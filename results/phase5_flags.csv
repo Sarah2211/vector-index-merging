@@ -1,0 +1,65 @@
+dataset,pid,method,kind,detail
+deep1m,R50,hnsw_merger,recall gap > 1 point,max gap 1.73 points vs hnswlib rebuild
+deep1m,R70,hnsw_merger,recall gap > 1 point,max gap 1.84 points vs hnswlib rebuild
+deep1m,R70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,R90,hnsw_merger,recall gap > 1 point,max gap 1.27 points vs hnswlib rebuild
+deep1m,R90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,R99,rnsm_pa,recall gap > 1 point,max gap 1.08 points vs hnswlib rebuild
+deep1m,R99,all,speed ranking differs from R50,rnsm < cm < hnsw_merger < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,S50,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < fgim < cm  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,S70,rnsm_pa,recall gap > 1 point,max gap 1.14 points vs hnswlib rebuild
+deep1m,S70,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,S90,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,S99,all,speed ranking differs from R50,rnsm < cm < hnsw_merger < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,X50,hnsw_merger,recall gap > 1 point,max gap 1.57 points vs hnswlib rebuild
+deep1m,X70,hnsw_merger,recall gap > 1 point,max gap 1.30 points vs hnswlib rebuild
+deep1m,X70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,X90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+deep1m,X99,all,speed ranking differs from R50,rnsm < cm < hnsw_merger < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+gist1m,R50,hnsw_merger,recall gap > 1 point,max gap 3.19 points vs hnswlib rebuild
+gist1m,R70,hnsw_merger,recall gap > 1 point,max gap 2.48 points vs hnswlib rebuild
+gist1m,R90,hnsw_merger,recall gap > 1 point,max gap 1.35 points vs hnswlib rebuild
+gist1m,R90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < fgim < rnsm_pa  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+gist1m,R99,rnsm_pa,recall gap > 1 point,max gap 1.65 points vs hnswlib rebuild
+gist1m,R99,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+gist1m,S90,all,speed ranking differs from R50,hnsw_merger < rnsm_pa < rnsm < cm < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+gist1m,S99,all,speed ranking differs from R50,hnsw_merger < rnsm_pa < rnsm < cm < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+gist1m,X50,hnsw_merger,recall gap > 1 point,max gap 1.31 points vs hnswlib rebuild
+gist1m,X70,hnsw_merger,recall gap > 1 point,max gap 1.37 points vs hnswlib rebuild
+gist1m,X90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+gist1m,X99,rnsm_pa,recall gap > 1 point,max gap 1.81 points vs hnswlib rebuild
+gist1m,X99,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,R50,hnsw_merger,recall gap > 1 point,max gap 2.04 points vs hnswlib rebuild
+glove100,R70,hnsw_merger,recall gap > 1 point,max gap 1.79 points vs hnswlib rebuild
+glove100,R70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < fgim < cm  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,R90,hnsw_merger,recall gap > 1 point,max gap 1.10 points vs hnswlib rebuild
+glove100,R90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,R99,all,speed ranking differs from R50,rnsm < hnsw_merger < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,S70,all,speed ranking differs from R50,hnsw_merger < rnsm < fgim < cm < rnsm_pa  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,S90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,S99,all,speed ranking differs from R50,rnsm < cm < hnsw_merger < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,X50,hnsw_merger,recall gap > 1 point,max gap 1.61 points vs hnswlib rebuild
+glove100,X70,hnsw_merger,recall gap > 1 point,max gap 1.49 points vs hnswlib rebuild
+glove100,X70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < fgim < cm  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,X90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+glove100,X99,all,speed ranking differs from R50,rnsm < hnsw_merger < cm < rnsm_pa < fgim  (R50: hnsw_merger < fgim < rnsm < rnsm_pa < cm)
+sift1m,R50,hnsw_merger,recall gap > 1 point,max gap 1.85 points vs hnswlib rebuild
+sift1m,R70,hnsw_merger,recall gap > 1 point,max gap 1.84 points vs hnswlib rebuild
+sift1m,R70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,R90,hnsw_merger,recall gap > 1 point,max gap 1.19 points vs hnswlib rebuild
+sift1m,R90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,R99,rnsm_pa,recall gap > 1 point,max gap 1.08 points vs hnswlib rebuild
+sift1m,R99,all,speed ranking differs from R50,rnsm < hnsw_merger < cm < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,S50,cm,recall gap > 1 point,max gap 1.51 points vs hnswlib rebuild
+sift1m,S50,rnsm,recall gap > 1 point,max gap 1.52 points vs hnswlib rebuild
+sift1m,S50,rnsm_pa,recall gap > 1 point,max gap 1.79 points vs hnswlib rebuild
+sift1m,S50,all,speed ranking differs from R50,hnsw_merger < rnsm < fgim < cm < rnsm_pa  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,S70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,S90,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,S99,all,speed ranking differs from R50,rnsm < cm < hnsw_merger < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,X50,hnsw_merger,recall gap > 1 point,max gap 1.55 points vs hnswlib rebuild
+sift1m,X50,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < fgim < cm  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,X70,hnsw_merger,recall gap > 1 point,max gap 1.49 points vs hnswlib rebuild
+sift1m,X70,all,speed ranking differs from R50,hnsw_merger < rnsm < rnsm_pa < cm < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,X90,all,speed ranking differs from R50,hnsw_merger < rnsm < cm < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)
+sift1m,X99,all,speed ranking differs from R50,rnsm < cm < hnsw_merger < rnsm_pa < fgim  (R50: hnsw_merger < rnsm_pa < rnsm < fgim < cm)

@@ -1,0 +1,37 @@
+{
+  "n": 200000,
+  "dim": 64,
+  "threads": 24,
+  "rows": [
+    {
+      "binary": "vim_hnswmerger_orig",
+      "shard_build_seconds": 13.380450929,
+      "merge_seconds": 1.410112428,
+      "distance_calls_merge": 35226245,
+      "distance_calls_shard_builds": 313762108,
+      "recall_by_ef": {
+        "10": 0.556,
+        "40": 0.8856000000000002,
+        "100": 0.9841,
+        "200": 0.998
+      },
+      "qps_ef100": 6787.38289592542,
+      "wall_total": 16.502861976623535
+    },
+    {
+      "binary": "vim_hnswmerger",
+      "shard_build_seconds": 1.75499699,
+      "merge_seconds": 0.294695259,
+      "distance_calls_merge": 34897827,
+      "distance_calls_shard_builds": 313392232,
+      "recall_by_ef": {
+        "10": 0.5617000000000001,
+        "40": 0.8896000000000002,
+        "100": 0.9845,
+        "200": 0.9975
+      },
+      "qps_ef100": 6575.7099560601855,
+      "wall_total": 3.806628465652466
+    }
+  ]
+}

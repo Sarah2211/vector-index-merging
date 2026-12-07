@@ -1,0 +1,41 @@
+{
+  "driver": "vim_hnswmerger",
+  "mode": "merge",
+  "metric": "l2",
+  "M": 16,
+  "ef_construction": 200,
+  "k": 10,
+  "build_threads": 1,
+  "search_threads": 1,
+  "search_repeats": 3,
+  "shard0_size": 25000,
+  "shard1_size": 25000,
+  "lambda": 4,
+  "alpha": 1.049999952,
+  "shard0_build_seconds": 3.032399927,
+  "shard1_build_seconds": 3.029201275,
+  "distance_calls_shard_builds": 61204063,
+  "peak_rss_mib_after_shard_builds": 84.62890625,
+  "merge_seconds": 0.311734317,
+  "distance_calls_merge": 6123286,
+  "full_build_seconds": null,
+  "insertion_seconds": null,
+  "peak_rss_mib_after_merge": 87.57421875,
+  "num_queries": 1000,
+  "search": [{
+      "ef": 10,
+      "elapsed_seconds": [0.016403459, 0.015437661, 0.015310989]
+    }, {
+      "ef": 40,
+      "elapsed_seconds": [0.039405736, 0.039113242, 0.039213624]
+    }, {
+      "ef": 100,
+      "elapsed_seconds": [0.072401837, 0.072199695, 0.072177985]
+    }, {
+      "ef": 200,
+      "elapsed_seconds": [0.112810594, 0.112947643, 0.113077449]
+    }],
+  "nodes_per_level": [50000, 3110, 148, 6],
+  "entry_point_original_id": 8688,
+  "peak_rss_mib": 87.57421875
+}

@@ -1,0 +1,741 @@
+dataset,pid,setting,run,method,criterion,metric,merged,rebuild_live,holds,rule
+sift1m,R50,K30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N1,N1_reach_level0,0.9999971271591195,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N1,N1_largest_scc_share,0.9999971271591195,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_mean_out_degree,18.076360110604373,20.88016518835063,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_in_degree_skew,1.0036820731200145,1.320048837011053,True,in-degree skew close
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N1,N1_reach_level0,0.9999956907386792,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N1,N1_largest_scc_share,0.9999956907386792,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_mean_out_degree,16.618766833052035,20.88016518835063,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_in_degree_skew,0.9732766508833728,1.320048837011053,True,in-degree skew close
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N1,N1_reach_level0,0.9999956907386792,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N1,N1_largest_scc_share,0.9999956907386792,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_mean_out_degree,16.61874672316587,20.88016518835063,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_in_degree_skew,0.9732961162449055,1.320048837011053,True,in-degree skew close
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N1,N1_reach_level0,0.9999956907386792,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N1,N1_largest_scc_share,0.9999956907386792,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_mean_out_degree,16.499193449922792,20.88016518835063,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_in_degree_skew,0.9839803401096296,1.320048837011053,True,in-degree skew close
+sift1m,R50,K30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N1,N1_reach_level0,0.9999856357955974,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N1,N1_largest_scc_share,0.9999856357955974,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_mean_out_degree,18.771655115452294,20.88016518835063,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_in_degree_skew,0.9231396136268825,1.320048837011053,True,in-degree skew close
+sift1m,R50,K30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N1,N1_reach_level0,0.9999683987503142,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N1,N1_largest_scc_share,0.9999597802276726,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_mean_out_degree,16.347862247279778,20.88016518835063,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_in_degree_skew,1.0958292200169446,1.320048837011053,True,in-degree skew close
+sift1m,R50,K30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N1,N1_reach_level0,0.999994254318239,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N1,N1_largest_scc_share,0.999994254318239,1.0,True,SCC within 1 pt
+sift1m,R50,K30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_mean_out_degree,19.121071569648436,20.88016518835063,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,K30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_in_degree_skew,1.1605618765748789,1.320048837011053,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N1,N1_reach_level0,0.9999939963377661,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N1,N1_largest_scc_share,0.9999939963377661,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_mean_out_degree,16.718578332782997,20.354436206085712,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_in_degree_skew,0.9604385837411776,1.2557941496677252,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N1,N1_reach_level0,0.9999959975585107,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N1,N1_largest_scc_share,0.9999959975585107,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_mean_out_degree,15.508266042285795,20.354436206085712,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_in_degree_skew,0.9807697323373724,1.2557941496677252,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N1,N1_reach_level0,0.9999959975585107,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N1,N1_largest_scc_share,0.9999959975585107,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_mean_out_degree,15.508270044727283,20.354436206085712,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_in_degree_skew,0.9807728689317442,1.2557941496677252,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N1,N1_reach_level0,0.9999899938962767,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N1,N1_largest_scc_share,0.9999899938962767,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_mean_out_degree,15.314411791192628,20.354436206085712,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_in_degree_skew,0.991559775417718,1.2557941496677252,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N1,N1_reach_level0,0.9999779865718088,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N1,N1_largest_scc_share,0.9999779865718088,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_mean_out_degree,17.52847236814457,20.354436206085712,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_in_degree_skew,0.884392957410455,1.2557941496677252,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N1,N1_reach_level0,0.9998539108856402,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N1,N1_largest_scc_share,0.9998198901329811,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_mean_out_degree,13.914277709402736,20.354436206085712,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_in_degree_skew,1.124508445570721,1.2557941496677252,True,in-degree skew close
+sift1m,R50,K50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N1,N1_reach_level0,0.9999659792473409,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,K50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N1,N1_largest_scc_share,0.9999659792473409,1.0,True,SCC within 1 pt
+sift1m,R50,K50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,K50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_mean_out_degree,16.705470336905513,20.354436206085712,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,K50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_in_degree_skew,1.1302063105042246,1.2557941496677252,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N1,N1_reach_level0,0.9999914285714285,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N1,N1_largest_scc_share,0.9999914285714285,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_mean_out_degree,18.239082857142858,21.177945714285713,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_in_degree_skew,0.9567746424440134,1.300657821853131,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N1,N1_reach_level0,0.9999971428571428,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N1,N1_largest_scc_share,0.9999971428571428,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_mean_out_degree,16.821032857142857,21.177945714285713,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_in_degree_skew,0.9504369980438089,1.300657821853131,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N1,N1_reach_level0,0.9999971428571428,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N1,N1_largest_scc_share,0.9999971428571428,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_mean_out_degree,16.821027142857144,21.177945714285713,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_in_degree_skew,0.9504404353711084,1.300657821853131,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N1,N1_reach_level0,0.9999928571428571,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N1,N1_largest_scc_share,0.9999928571428571,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_mean_out_degree,16.61373,21.177945714285713,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_in_degree_skew,0.9690147835326445,1.300657821853131,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N1,N1_reach_level0,0.9999785714285714,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N1,N1_largest_scc_share,0.9999785714285714,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_mean_out_degree,18.900548571428573,21.177945714285713,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_in_degree_skew,0.9070459522615033,1.300657821853131,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N1,N1_reach_level0,0.9998385714285715,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N1,N1_largest_scc_share,0.9998142857142858,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_max_out_degree,31,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_mean_out_degree,14.07041,21.177945714285713,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_in_degree_skew,1.0772469391389417,1.300657821853131,True,in-degree skew close
+sift1m,R50,U30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N1,N1_reach_level0,0.99998,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N1,N1_largest_scc_share,0.99998,0.9999985714285714,True,SCC within 1 pt
+sift1m,R50,U30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_mean_out_degree,17.08809857142857,21.177945714285713,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_in_degree_skew,1.217131450439862,1.300657821853131,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N1,N1_reach_level0,0.999996,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N1,N1_largest_scc_share,0.999996,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_mean_out_degree,16.950396,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_in_degree_skew,0.8925628035445705,1.2256941439961326,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N1,N1_reach_level0,0.999998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N1,N1_largest_scc_share,0.999998,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_mean_out_degree,16.595146,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_in_degree_skew,0.9490362197450685,1.2256941439961326,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N1,N1_reach_level0,0.999998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N1,N1_largest_scc_share,0.999998,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_mean_out_degree,16.59517,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_in_degree_skew,0.9490062604135603,1.2256941439961326,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N1,N1_reach_level0,0.999984,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N1,N1_largest_scc_share,0.999984,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_mean_out_degree,16.205142,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_in_degree_skew,0.9745706414901713,1.2256941439961326,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N1,N1_reach_level0,0.999966,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N1,N1_largest_scc_share,0.999966,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_mean_out_degree,17.636808,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_in_degree_skew,0.8498801900873879,1.2256941439961326,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N1,N1_reach_level0,0.998704,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N1,N1_largest_scc_share,0.998386,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_max_out_degree,27,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_mean_out_degree,10.04148,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_in_degree_skew,1.0289757815762082,1.2256941439961326,True,in-degree skew close
+sift1m,R50,U50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N1,N1_reach_level0,0.999886,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,U50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N1,N1_largest_scc_share,0.999886,1.0,True,SCC within 1 pt
+sift1m,R50,U50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_max_out_degree,29,32,True,out-degree <= 2M
+sift1m,R50,U50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_mean_out_degree,13.213178,21.103142,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,U50,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_in_degree_skew,1.1784846846844685,1.2256941439961326,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N6,N6_mean_out_degree,15.806161428571428,21.084352857142857,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N6,N6_in_degree_skew,1.5058551197107766,1.3608665125094612,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N6,N6_mean_out_degree,15.719422857142858,21.084352857142857,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N6,N6_in_degree_skew,1.6164060881358553,1.3608665125094612,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N1,N1_reach_level0,0.9999957142857143,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N1,N1_largest_scc_share,0.9999957142857143,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N6,N6_mean_out_degree,15.677958571428572,21.084352857142857,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N6,N6_in_degree_skew,1.631367544568542,1.3608665125094612,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N6,N6_mean_out_degree,15.694822857142857,21.084352857142857,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N6,N6_in_degree_skew,1.4868338370980547,1.3608665125094612,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N1,N1_reach_level0,0.9999957142857143,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N1,N1_largest_scc_share,0.9999957142857143,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N6,N6_mean_out_degree,16.410175714285714,21.084352857142857,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N6,N6_in_degree_skew,1.382437754227637,1.3608665125094612,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N1,N1_reach_level0,0.9999814285714286,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N1,N1_largest_scc_share,0.99998,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N6,N6_mean_out_degree,16.013424285714287,21.084352857142857,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N6,N6_in_degree_skew,1.24388338142861,1.3608665125094612,True,in-degree skew close
+sift1m,S50,B30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,S50,B30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N6,N6_mean_out_degree,21.83891857142857,21.084352857142857,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,B30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N6,N6_in_degree_skew,77.35089026967381,1.3608665125094612,False,in-degree skew close
+sift1m,S50,B50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B50,consolidate,N1,N1_reach_level0,0.999998,0.999998,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B50,consolidate,N1,N1_largest_scc_share,0.999998,0.999998,True,SCC within 1 pt
+sift1m,S50,B50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B50,consolidate,N6,N6_mean_out_degree,15.371158,21.309716,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B50,consolidate,N6,N6_in_degree_skew,1.8423425448951187,1.4247096501923655,True,in-degree skew close
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N1,N1_reach_level0,0.999998,0.999998,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N1,N1_largest_scc_share,0.999998,0.999998,True,SCC within 1 pt
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N6,N6_mean_out_degree,15.169704,21.309716,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N6,N6_in_degree_skew,1.4001048707892318,1.4247096501923655,True,in-degree skew close
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N1,N1_reach_level0,0.999998,0.999998,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N1,N1_largest_scc_share,0.999998,0.999998,True,SCC within 1 pt
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N6,N6_mean_out_degree,15.298164,21.309716,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N6,N6_in_degree_skew,1.8340047068281757,1.4247096501923655,True,in-degree skew close
+sift1m,S50,B50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B50,lucene,N1,N1_reach_level0,0.999998,0.999998,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B50,lucene,N1,N1_largest_scc_share,0.999998,0.999998,True,SCC within 1 pt
+sift1m,S50,B50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B50,lucene,N6,N6_mean_out_degree,15.491076,21.309716,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_B50,lucene,N6,N6_in_degree_skew,1.8303276578824474,1.4247096501923655,True,in-degree skew close
+sift1m,S50,B50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B50,tomb,N1,N1_reach_level0,0.945114,0.999998,False,reach >= 99.5% and within 0.5 pt
+sift1m,S50,B50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B50,tomb,N1,N1_largest_scc_share,0.945114,0.999998,False,SCC within 1 pt
+sift1m,S50,B50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B50,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,B50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B50,tomb,N6,N6_mean_out_degree,15.11684,21.309716,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,B50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_B50,tomb,N6,N6_in_degree_skew,1.2624856009452563,1.4247096501923655,True,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N1,N1_reach_level0,0.9999971271591195,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N1,N1_largest_scc_share,0.9999971271591195,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_mean_out_degree,15.798023485474198,20.8766287212267,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_in_degree_skew,2.268713612035623,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N1,N1_reach_level0,0.9999971271591195,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N1,N1_largest_scc_share,0.9999971271591195,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_mean_out_degree,15.70874277300966,20.8766287212267,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_in_degree_skew,2.5008023167359394,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N1,N1_reach_level0,0.9999971271591195,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N1,N1_largest_scc_share,0.9999971271591195,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_mean_out_degree,15.70874277300966,20.8766287212267,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_in_degree_skew,2.500802360240312,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N1,N1_reach_level0,0.9999971271591195,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N1,N1_largest_scc_share,0.9999971271591195,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_mean_out_degree,15.695335224620246,20.8766287212267,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_in_degree_skew,2.2030130681396924,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N1,N1_reach_level0,0.9999899450569182,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N1,N1_largest_scc_share,0.9999899450569182,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_mean_out_degree,17.27720185298237,20.8766287212267,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_in_degree_skew,1.941918126097714,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N1,N1_reach_level0,0.99994541602327,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N1,N1_largest_scc_share,0.999939670341509,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_mean_out_degree,14.786101195820017,20.8766287212267,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_in_degree_skew,1.8141193471246233,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N1,N1_reach_level0,0.9999813265342766,0.9999985635795597,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N1,N1_largest_scc_share,0.9999813265342766,0.9999985635795597,True,SCC within 1 pt
+sift1m,S50,K30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_mean_out_degree,18.6126864653284,20.8766287212267,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,K30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_in_degree_skew,71.7987081534552,1.3190465854261542,False,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N1,N1_reach_level0,0.9999979987792553,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N1,N1_largest_scc_share,0.9999979987792553,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_mean_out_degree,14.913417184482535,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_in_degree_skew,2.444285515764078,1.255801469125148,False,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N1,N1_reach_level0,0.9999959975585107,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N1,N1_largest_scc_share,0.9999959975585107,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_mean_out_degree,14.829351904661843,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_in_degree_skew,2.8625525827618823,1.255801469125148,False,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N1,N1_reach_level0,0.9999959975585107,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N1,N1_largest_scc_share,0.9999959975585107,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_mean_out_degree,14.829353905882588,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_in_degree_skew,2.8626920879954825,1.255801469125148,False,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N1,N1_reach_level0,0.9999959975585107,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N1,N1_largest_scc_share,0.9999959975585107,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_mean_out_degree,14.805961636598324,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_in_degree_skew,2.2906573278574527,1.255801469125148,False,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N1,N1_reach_level0,0.9999799877925535,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N1,N1_largest_scc_share,0.9999799877925535,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_mean_out_degree,16.897463452706152,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_in_degree_skew,1.7736571194743747,1.255801469125148,False,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N1,N1_reach_level0,0.9998078828085132,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N1,N1_largest_scc_share,0.9997758632765987,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_mean_out_degree,12.614092596483856,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_in_degree_skew,1.525905406155185,1.255801469125148,True,in-degree skew close
+sift1m,S50,K50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N1,N1_reach_level0,0.9999339597154264,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,K50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N1,N1_largest_scc_share,0.9999339597154264,1.0,True,SCC within 1 pt
+sift1m,S50,K50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,K50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_mean_out_degree,16.185357067811363,20.35506659062028,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,K50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_in_degree_skew,72.20325067405693,1.255801469125148,False,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_mean_out_degree,16.560272857142856,21.179987142857144,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_in_degree_skew,1.737354826734317,1.3020413814984717,True,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_mean_out_degree,16.45740142857143,21.179987142857144,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_in_degree_skew,1.858809049176047,1.3020413814984717,False,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_mean_out_degree,16.457402857142856,21.179987142857144,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_in_degree_skew,1.8588084672716274,1.3020413814984717,False,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_mean_out_degree,16.43982,21.179987142857144,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_in_degree_skew,1.6096768223690814,1.3020413814984717,True,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N1,N1_reach_level0,0.9999828571428572,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N1,N1_largest_scc_share,0.9999828571428572,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_mean_out_degree,18.2529,21.179987142857144,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_in_degree_skew,1.3250191194242935,1.3020413814984717,True,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N1,N1_reach_level0,0.99955,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N1,N1_largest_scc_share,0.9995385714285714,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_max_out_degree,31,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_mean_out_degree,12.904311428571429,21.179987142857144,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_in_degree_skew,2.161497482680043,1.3020413814984717,False,in-degree skew close
+sift1m,S50,U30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N1,N1_reach_level0,0.9999214285714285,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N1,N1_largest_scc_share,0.9999214285714285,1.0,True,SCC within 1 pt
+sift1m,S50,U30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_mean_out_degree,16.214522857142857,21.179987142857144,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_in_degree_skew,70.2760429232686,1.3020413814984717,False,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N1,N1_reach_level0,0.99999,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N1,N1_largest_scc_share,0.99999,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_mean_out_degree,16.26563,21.101364,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_in_degree_skew,1.4622158213173073,1.2253118948428492,True,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N1,N1_reach_level0,0.999992,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N1,N1_largest_scc_share,0.999992,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_mean_out_degree,16.184048,21.101364,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_in_degree_skew,1.6043937909183295,1.2253118948428492,True,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N1,N1_reach_level0,0.999992,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N1,N1_largest_scc_share,0.999992,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_mean_out_degree,16.184048,21.101364,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_in_degree_skew,1.6043937909183295,1.2253118948428492,True,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N1,N1_reach_level0,0.99999,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N1,N1_largest_scc_share,0.99999,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_mean_out_degree,16.14789,21.101364,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_in_degree_skew,1.3932169816894886,1.2253118948428492,True,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N1,N1_reach_level0,0.99998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N1,N1_largest_scc_share,0.99998,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_mean_out_degree,18.05473,21.101364,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_in_degree_skew,1.127906569497082,1.2253118948428492,True,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N1,N1_reach_level0,0.99732,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N1,N1_largest_scc_share,0.997046,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_max_out_degree,28,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_mean_out_degree,9.22011,21.101364,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_in_degree_skew,1.7620061726718594,1.2253118948428492,False,in-degree skew close
+sift1m,S50,U50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N1,N1_reach_level0,0.999372,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,U50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N1,N1_largest_scc_share,0.999368,1.0,True,SCC within 1 pt
+sift1m,S50,U50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_max_out_degree,30,32,True,out-degree <= 2M
+sift1m,S50,U50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_mean_out_degree,12.125094,21.101364,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,U50,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_in_degree_skew,48.98021981116805,1.2253118948428492,False,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N1,N1_reach_level0,0.9999942857142857,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N1,N1_largest_scc_share,0.9999942857142857,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N6,N6_mean_out_degree,19.53329857142857,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_B30,consolidate,N6,N6_in_degree_skew,1.3733297595488068,1.4336919799154286,True,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N1,N1_reach_level0,0.9999942857142857,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N1,N1_largest_scc_share,0.9999942857142857,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N6,N6_mean_out_degree,19.59196142857143,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm,N6,N6_in_degree_skew,1.3787090225143135,1.4336919799154286,True,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N1,N1_reach_level0,0.9999942857142857,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N1,N1_largest_scc_share,0.9999942857142857,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N6,N6_mean_out_degree,19.588345714285715,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_bud,N6,N6_in_degree_skew,1.377376094416147,1.4336919799154286,True,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N1,N1_reach_level0,0.9999942857142857,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N1,N1_largest_scc_share,0.9999942857142857,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N6,N6_mean_out_degree,19.574238571428573,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B30,drnsm_nr,N6,N6_in_degree_skew,1.3733818035955472,1.4336919799154286,True,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N1,N1_reach_level0,0.9999957142857143,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N1,N1_largest_scc_share,0.9999957142857143,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N6,N6_mean_out_degree,20.88971,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_B30,lucene,N6,N6_in_degree_skew,1.305140276249602,1.4336919799154286,True,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N1,N1_reach_level0,0.99988,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N1,N1_largest_scc_share,0.9998771428571429,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N6,N6_mean_out_degree,19.58781,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_B30,tomb,N6,N6_in_degree_skew,1.2858294939460382,1.4336919799154286,True,in-degree skew close
+sift1m,S90,B30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N1,N1_reach_level0,0.9998942857142857,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N1,N1_largest_scc_share,0.9998928571428571,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,B30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N6,N6_mean_out_degree,19.640865714285713,21.444502857142858,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_B30,tomb_hm,N6,N6_in_degree_skew,2.6555261226131215,1.4336919799154286,False,in-degree skew close
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm,N1,N1_reach_level0,0.99998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm,N1,N1_largest_scc_share,0.99998,1.0,True,SCC within 1 pt
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm,N6,N6_mean_out_degree,21.079706,21.379156,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm,N6,N6_in_degree_skew,1.3585771383530527,1.4258746100566175,True,in-degree skew close
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N1,N1_reach_level0,0.99998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N1,N1_largest_scc_share,0.99998,1.0,True,SCC within 1 pt
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N6,N6_mean_out_degree,21.079706,21.379156,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_bud,N6,N6_in_degree_skew,1.3585771383530527,1.4258746100566175,True,in-degree skew close
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N1,N1_reach_level0,0.99998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N1,N1_largest_scc_share,0.99998,1.0,True,SCC within 1 pt
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N6,N6_mean_out_degree,21.079706,21.379156,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,B50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_B50,drnsm_nr,N6,N6_in_degree_skew,1.3585771383530527,1.4258746100566175,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N1,N1_reach_level0,0.9999985635795597,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N1,N1_largest_scc_share,0.9999985635795597,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_mean_out_degree,16.936373756598556,20.878287786835205,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K30,consolidate,N6,N6_in_degree_skew,1.4779047138567507,1.3194242042491517,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N1,N1_reach_level0,0.9999985635795597,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N1,N1_largest_scc_share,0.9999985635795597,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_mean_out_degree,16.606808632886846,20.878287786835205,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm,N6,N6_in_degree_skew,1.4364628875272565,1.3194242042491517,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N1,N1_reach_level0,0.9999985635795597,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N1,N1_largest_scc_share,0.9999985635795597,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_mean_out_degree,16.606751176069235,20.878287786835205,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_bud,N6,N6_in_degree_skew,1.4364973005923223,1.3194242042491517,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N1,N1_reach_level0,0.9999985635795597,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N1,N1_largest_scc_share,0.9999985635795597,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_mean_out_degree,16.566958020612635,20.878287786835205,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K30,drnsm_nr,N6,N6_in_degree_skew,1.4021324694853385,1.3194242042491517,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N1,N1_reach_level0,0.9999913814773584,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N1,N1_largest_scc_share,0.9999913814773584,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_mean_out_degree,19.3733357273674,20.878287786835205,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K30,lucene,N6,N6_in_degree_skew,1.1013374784587597,1.3194242042491517,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N1,N1_reach_level0,0.9999798901138364,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N1,N1_largest_scc_share,0.9999798901138364,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_mean_out_degree,17.53563830933314,20.878287786835205,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K30,tomb,N6,N6_in_degree_skew,1.405660370775137,1.3194242042491517,True,in-degree skew close
+sift1m,S90,K30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N1,N1_reach_level0,0.9999841993751571,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N1,N1_largest_scc_share,0.9999841993751571,1.0,True,SCC within 1 pt
+sift1m,S90,K30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_mean_out_degree,17.644450030523934,20.878287786835205,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K30,tomb_hm,N6,N6_in_degree_skew,4.863401814202791,1.3194242042491517,False,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N1,N1_reach_level0,0.9999979987792553,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N1,N1_largest_scc_share,0.9999979987792553,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_mean_out_degree,15.49731736359179,20.359709422747876,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_K50,consolidate,N6,N6_in_degree_skew,1.7560886217456804,1.2565300102209427,False,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_mean_out_degree,15.289502596583915,20.359709422747876,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm,N6,N6_in_degree_skew,1.7972259457411084,1.2565300102209427,False,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_mean_out_degree,15.289496592921683,20.359709422747876,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_bud,N6,N6_in_degree_skew,1.797181142624364,1.2565300102209427,False,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N1,N1_reach_level0,1.0,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N1,N1_largest_scc_share,1.0,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_mean_out_degree,15.219569937661975,20.359709422747876,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_K50,drnsm_nr,N6,N6_in_degree_skew,1.6543854270540403,1.2565300102209427,True,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N1,N1_reach_level0,0.9999719829095748,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N1,N1_largest_scc_share,0.9999719829095748,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_mean_out_degree,18.00381032429782,20.359709422747876,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_K50,lucene,N6,N6_in_degree_skew,1.1065837632495779,1.2565300102209427,True,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N1,N1_reach_level0,0.9999319584946817,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N1,N1_largest_scc_share,0.9999259548324478,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_mean_out_degree,14.86809553827835,20.359709422747876,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_K50,tomb,N6,N6_in_degree_skew,1.3988736233587449,1.2565300102209427,True,in-degree skew close
+sift1m,S90,K50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N1,N1_reach_level0,0.9999359609361711,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,K50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N1,N1_largest_scc_share,0.9999319584946817,1.0,True,SCC within 1 pt
+sift1m,S90,K50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,K50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_mean_out_degree,15.109644883378861,20.359709422747876,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,K50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_K50,tomb_hm,N6,N6_in_degree_skew,22.838863948898805,1.2565300102209427,False,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N1,N1_reach_level0,0.9999985714285714,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N1,N1_largest_scc_share,0.9999985714285714,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_mean_out_degree,17.117265714285715,21.179912857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U30,consolidate,N6,N6_in_degree_skew,1.4324981029673678,1.3015224561142211,True,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N1,N1_reach_level0,0.9999985714285714,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N1,N1_largest_scc_share,0.9999985714285714,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_mean_out_degree,16.766491428571427,21.179912857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm,N6,N6_in_degree_skew,1.4150116396918366,1.3015224561142211,True,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N1,N1_reach_level0,0.9999985714285714,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N1,N1_largest_scc_share,0.9999985714285714,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_mean_out_degree,16.766485714285714,21.179912857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_bud,N6,N6_in_degree_skew,1.4149769205790914,1.3015224561142211,True,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N1,N1_reach_level0,0.9999985714285714,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N1,N1_largest_scc_share,0.9999985714285714,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_mean_out_degree,16.707528571428572,21.179912857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U30,drnsm_nr,N6,N6_in_degree_skew,1.3732112778480223,1.3015224561142211,True,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N1,N1_reach_level0,0.9999871428571429,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N1,N1_largest_scc_share,0.9999871428571429,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_mean_out_degree,19.017527142857144,21.179912857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U30,lucene,N6,N6_in_degree_skew,1.0534072846393434,1.3015224561142211,True,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N1,N1_reach_level0,0.9999242857142857,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N1,N1_largest_scc_share,0.9999228571428571,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_max_out_degree,31,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_mean_out_degree,15.077832857142857,21.179912857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U30,tomb,N6,N6_in_degree_skew,1.5777905494435531,1.3015224561142211,True,in-degree skew close
+sift1m,S90,U30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N1,N1_reach_level0,0.99995,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N1,N1_largest_scc_share,0.99995,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,U30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_mean_out_degree,15.256105714285715,21.179912857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U30,tomb_hm,N6,N6_in_degree_skew,5.455057098046204,1.3015224561142211,False,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N1,N1_reach_level0,0.999996,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N1,N1_largest_scc_share,0.999996,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_mean_out_degree,16.639574,21.099954,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_U50,consolidate,N6,N6_in_degree_skew,1.3253416204284507,1.224788156227416,True,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N1,N1_reach_level0,0.999994,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N1,N1_largest_scc_share,0.999994,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_mean_out_degree,16.48137,21.099954,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm,N6,N6_in_degree_skew,1.3896360909351384,1.224788156227416,True,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N1,N1_reach_level0,0.999994,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N1,N1_largest_scc_share,0.999994,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_mean_out_degree,16.481374,21.099954,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_bud,N6,N6_in_degree_skew,1.3895474597879764,1.224788156227416,True,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N1,N1_reach_level0,0.999994,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N1,N1_largest_scc_share,0.999994,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_mean_out_degree,16.364042,21.099954,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_U50,drnsm_nr,N6,N6_in_degree_skew,1.3040818891589794,1.224788156227416,True,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N1,N1_reach_level0,0.999976,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N1,N1_largest_scc_share,0.999976,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_mean_out_degree,18.568202,21.099954,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_U50,lucene,N6,N6_in_degree_skew,0.9243530595993371,1.224788156227416,True,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N1,N1_reach_level0,0.99931,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N1,N1_largest_scc_share,0.999296,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_max_out_degree,28,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_mean_out_degree,10.762,21.099954,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_U50,tomb,N6,N6_in_degree_skew,1.4529626700839129,1.224788156227416,True,in-degree skew close
+sift1m,S90,U50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N1,N1_reach_level0,0.999494,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,U50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N1,N1_largest_scc_share,0.999484,1.0,True,SCC within 1 pt
+sift1m,S90,U50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_max_out_degree,29,32,True,out-degree <= 2M
+sift1m,S90,U50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_mean_out_degree,11.066834,21.099954,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,U50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_U50,tomb_hm,N6,N6_in_degree_skew,11.690099229752724,1.224788156227416,False,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N1,N1_reach_level0,0.9999942857142857,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N1,N1_largest_scc_share,0.9999914285714285,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_mean_out_degree,18.1436,21.177842857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_in_degree_skew,1.0480942732704748,1.309688195078686,True,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_mean_out_degree,20.911527142857143,21.177842857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_in_degree_skew,1.1241379695617901,1.309688195078686,True,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_mean_out_degree,20.91155285714286,21.177842857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_in_degree_skew,1.1241452025937522,1.309688195078686,True,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N1,N1_reach_level0,0.9999971428571428,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N1,N1_largest_scc_share,0.9999971428571428,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_mean_out_degree,20.911518571428573,21.177842857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_in_degree_skew,1.1241453304894335,1.309688195078686,True,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N1,N1_reach_level0,0.9999957142857143,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N1,N1_largest_scc_share,0.9999942857142857,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_mean_out_degree,18.308108571428573,21.177842857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_in_degree_skew,1.0255926530428332,1.309688195078686,True,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N1,N1_reach_level0,0.9999514285714286,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N1,N1_largest_scc_share,0.9999442857142857,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_mean_out_degree,17.017142857142858,21.177842857142856,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_in_degree_skew,0.9621704811919384,1.309688195078686,True,in-degree skew close
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N1,N1_reach_level0,0.9999985714285714,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N1,N1_largest_scc_share,0.9999985714285714,1.0,True,SCC within 1 pt
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_mean_out_degree,18.917144285714286,21.177842857142856,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,BIG30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_in_degree_skew,1.2702917127254951,1.309688195078686,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N1,N1_reach_level0,0.9999942857142857,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N1,N1_largest_scc_share,0.9999942857142857,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N6,N6_mean_out_degree,18.721984285714285,21.18782,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N6,N6_in_degree_skew,1.151646215041287,1.297608221287421,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N1,N1_reach_level0,0.9999957142857143,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N1,N1_largest_scc_share,0.9999957142857143,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N6,N6_mean_out_degree,16.713271428571428,21.18782,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N6,N6_in_degree_skew,1.271439567917824,1.297608221287421,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N1,N1_reach_level0,0.9999957142857143,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N1,N1_largest_scc_share,0.9999957142857143,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N6,N6_mean_out_degree,16.71326,21.18782,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N6,N6_in_degree_skew,1.271436026889674,1.297608221287421,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N1,N1_reach_level0,0.9999714285714286,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N1,N1_largest_scc_share,0.9999714285714286,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N6,N6_mean_out_degree,16.035574285714286,21.18782,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N6,N6_in_degree_skew,1.2163403146169702,1.297608221287421,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N1,N1_reach_level0,0.9999785714285714,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N1,N1_largest_scc_share,0.9999785714285714,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N6,N6_mean_out_degree,18.9203,21.18782,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N6,N6_in_degree_skew,1.2999374043855842,1.297608221287421,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N1,N1_reach_level0,0.9995414285714286,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N1,N1_largest_scc_share,0.9994585714285714,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N6,N6_mean_out_degree,12.324428571428571,21.18782,False,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N6,N6_in_degree_skew,0.9710971226958354,1.297608221287421,True,in-degree skew close
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N1,N1_reach_level0,0.9998885714285715,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N1,N1_largest_scc_share,0.9998885714285715,1.0,True,SCC within 1 pt
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N6,N6_mean_out_degree,20.330987142857143,21.18782,True,mean out-degree within 15% of rebuild_live
+sift1m,R50,SMALL30,results/raw/sift1m/R50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N6,N6_in_degree_skew,0.9531234289429835,1.297608221287421,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N1,N1_reach_level0,0.9999971428571428,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N1,N1_largest_scc_share,0.9999971428571428,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_mean_out_degree,19.548211428571427,21.08628285714286,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_in_degree_skew,1.3841903799979014,1.301906759981522,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N1,N1_reach_level0,0.9999985714285714,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N1,N1_largest_scc_share,0.9999985714285714,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_mean_out_degree,19.658201428571427,21.08628285714286,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_in_degree_skew,1.3944386281163488,1.301906759981522,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N1,N1_reach_level0,0.9999985714285714,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N1,N1_largest_scc_share,0.9999985714285714,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_mean_out_degree,19.658201428571427,21.08628285714286,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_in_degree_skew,1.3944368097125877,1.301906759981522,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N1,N1_reach_level0,0.9999985714285714,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N1,N1_largest_scc_share,0.9999985714285714,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_mean_out_degree,19.658201428571427,21.08628285714286,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_in_degree_skew,1.3944386281163488,1.301906759981522,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N1,N1_reach_level0,0.9999914285714285,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N1,N1_largest_scc_share,0.9999914285714285,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_mean_out_degree,20.213481428571427,21.08628285714286,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_in_degree_skew,1.2738830693804617,1.301906759981522,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N1,N1_reach_level0,0.9975914285714286,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N1,N1_largest_scc_share,0.9973671428571429,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_mean_out_degree,16.915475714285716,21.08628285714286,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_in_degree_skew,1.0007752182871403,1.301906759981522,True,in-degree skew close
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N1,N1_reach_level0,0.9995657142857143,0.9999971428571428,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N1,N1_largest_scc_share,0.9995585714285714,0.9999971428571428,True,SCC within 1 pt
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_mean_out_degree,18.38908142857143,21.08628285714286,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,BIG30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_in_degree_skew,51.55265012343498,1.301906759981522,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N1,N1_reach_level0,0.9999928571428571,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N1,N1_largest_scc_share,0.9999928571428571,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N6,N6_mean_out_degree,15.758794285714286,21.2461,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/consolidate/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,consolidate,N6,N6_in_degree_skew,4.894784337569117,1.3705968602423304,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N1,N1_reach_level0,0.9999914285714285,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N1,N1_largest_scc_share,0.9999914285714285,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N6,N6_mean_out_degree,15.60954142857143,21.2461,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm,N6,N6_in_degree_skew,6.331730770987981,1.3705968602423304,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N1,N1_reach_level0,0.9999914285714285,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N1,N1_largest_scc_share,0.9999914285714285,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N6,N6_mean_out_degree,15.60954142857143,21.2461,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_bud,N6,N6_in_degree_skew,6.331736737297118,1.3705968602423304,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N1,N1_reach_level0,0.9999928571428571,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N1,N1_largest_scc_share,0.9999928571428571,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N6,N6_mean_out_degree,15.547755714285714,21.2461,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,drnsm_nr,N6,N6_in_degree_skew,4.018359064659077,1.3705968602423304,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N1,N1_reach_level0,0.99998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N1,N1_largest_scc_share,0.99998,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N6,N6_mean_out_degree,16.28764142857143,21.2461,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/lucene/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,lucene,N6,N6_in_degree_skew,4.395841999951426,1.3705968602423304,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N1,N1_reach_level0,0.9995014285714285,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N1,N1_largest_scc_share,0.9994928571428572,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N6,N6_mean_out_degree,13.40585,21.2461,False,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb/efN128_efL64_krev5_kplus20_s100_r0_SMALL30,tomb,N6,N6_in_degree_skew,2.4961424358684425,1.3705968602423304,False,in-degree skew close
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N1,N1_reach_level0,0.9995585714285714,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N1,N1_largest_scc_share,0.99955,1.0,True,SCC within 1 pt
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N6,N6_mean_out_degree,19.336635714285713,21.2461,True,mean out-degree within 15% of rebuild_live
+sift1m,S50,SMALL30,results/raw/sift1m/S50/tomb_hm/lambda4_alpha1.05_s100_r0_SMALL30,tomb_hm,N6,N6_in_degree_skew,70.19091613417005,1.3705968602423304,False,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N1,N1_reach_level0,1.0,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N1,N1_largest_scc_share,1.0,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_mean_out_degree,17.471234285714285,21.085218571428573,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG30,consolidate,N6,N6_in_degree_skew,1.960086800005706,1.276758131423058,False,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N1,N1_reach_level0,1.0,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N1,N1_largest_scc_share,1.0,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_mean_out_degree,16.856637142857142,21.085218571428573,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm,N6,N6_in_degree_skew,1.9223442209948327,1.276758131423058,False,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N1,N1_reach_level0,1.0,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N1,N1_largest_scc_share,1.0,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_mean_out_degree,16.85663,21.085218571428573,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_bud,N6,N6_in_degree_skew,1.922125069787781,1.276758131423058,False,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N1,N1_reach_level0,1.0,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N1,N1_largest_scc_share,1.0,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_mean_out_degree,16.766565714285715,21.085218571428573,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG30,drnsm_nr,N6,N6_in_degree_skew,1.8201208541966643,1.276758131423058,False,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N1,N1_reach_level0,0.9999914285714285,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N1,N1_largest_scc_share,0.9999914285714285,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_mean_out_degree,19.212392857142856,21.085218571428573,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG30,lucene,N6,N6_in_degree_skew,1.70666277814037,1.276758131423058,True,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N1,N1_reach_level0,0.9999157142857142,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N1,N1_largest_scc_share,0.9999157142857142,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_mean_out_degree,15.186732857142857,21.085218571428573,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG30,tomb,N6,N6_in_degree_skew,1.9129094062659546,1.276758131423058,False,in-degree skew close
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N1,N1_reach_level0,0.9999271428571429,0.9999985714285714,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N1,N1_largest_scc_share,0.9999271428571429,0.9999985714285714,True,SCC within 1 pt
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_mean_out_degree,15.579358571428571,21.085218571428573,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG30,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG30,tomb_hm,N6,N6_in_degree_skew,10.28881988584414,1.276758131423058,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG50,consolidate,N1,N1_reach_level0,0.999998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG50,consolidate,N1,N1_largest_scc_share,0.999998,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG50,consolidate,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG50,consolidate,N6,N6_mean_out_degree,17.255782,20.866064,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/consolidate/efN128_efL64_krev5_kplus20_s100_r0_BIG50,consolidate,N6,N6_in_degree_skew,2.4452518485729073,1.2008803161592547,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm,N1,N1_reach_level0,0.999998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm,N1,N1_largest_scc_share,0.999998,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm,N6,N6_mean_out_degree,16.574748,20.866064,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm,N6,N6_in_degree_skew,2.578408811653667,1.2008803161592547,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_bud,N1,N1_reach_level0,0.999998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_bud,N1,N1_largest_scc_share,0.999998,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_bud,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_bud,N6,N6_mean_out_degree,16.574764,20.866064,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_bud/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_bud,N6,N6_in_degree_skew,2.578640757133957,1.2008803161592547,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_nr,N1,N1_reach_level0,0.999998,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_nr,N1,N1_largest_scc_share,0.999998,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_nr,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_nr,N6,N6_mean_out_degree,16.326864,20.866064,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/drnsm_nr/efN128_efL64_krev5_kplus20_s100_r0_BIG50,drnsm_nr,N6,N6_in_degree_skew,2.204141422045314,1.2008803161592547,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG50,lucene,N1,N1_reach_level0,0.999952,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG50,lucene,N1,N1_largest_scc_share,0.999952,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG50,lucene,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG50,lucene,N6,N6_mean_out_degree,19.040948,20.866064,True,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/lucene/efN128_efL64_krev5_kplus20_s100_r0_BIG50,lucene,N6,N6_in_degree_skew,2.1018064687553744,1.2008803161592547,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG50,tomb,N1,N1_reach_level0,0.999068,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG50,tomb,N1,N1_largest_scc_share,0.999044,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG50,tomb,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG50,tomb,N6,N6_mean_out_degree,11.30481,20.866064,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb/efN128_efL64_krev5_kplus20_s100_r0_BIG50,tomb,N6,N6_in_degree_skew,2.0767820947653743,1.2008803161592547,False,in-degree skew close
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG50,tomb_hm,N1,N1_reach_level0,0.999138,1.0,True,reach >= 99.5% and within 0.5 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG50,tomb_hm,N1,N1_largest_scc_share,0.999118,1.0,True,SCC within 1 pt
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG50,tomb_hm,N6,N6_max_out_degree,32,32,True,out-degree <= 2M
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG50,tomb_hm,N6,N6_mean_out_degree,12.322316,20.866064,False,mean out-degree within 15% of rebuild_live
+sift1m,S90,BIG50,results/raw/sift1m/S90/tomb_hm/lambda4_alpha1.05_s100_r0_BIG50,tomb_hm,N6,N6_in_degree_skew,16.402730110767916,1.2008803161592547,False,in-degree skew close

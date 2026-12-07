@@ -1,0 +1,7 @@
+step,cells,cells_quality_held,cells_failed,median_speedup,params_suffix
+A1_global_q99,6,3,"sift1m/R50(qps x0.976, recall -0.17pt);gist1m/R50(qps x0.916, recall -2.31pt);glove100/S50(qps x0.978, recall -0.09pt)",1.091686264735348,"efl-rule=global,efl-q=0.99"
+A1b_global_q95,6,3,"sift1m/R50(qps x0.977, recall -0.23pt);gist1m/R50(qps x0.912, recall -2.44pt);gist1m/S50(qps x0.970, recall -0.14pt)",1.1233029443968916,"efl-rule=global,efl-q=0.95"
+A2_perfollower,6,2,"sift1m/R50(qps x0.950, recall -0.45pt);gist1m/R50(qps x0.882, recall -3.04pt);gist1m/S50(qps x0.972, recall -0.33pt);glove100/R50(qps x0.989, recall -0.47pt)",1.2028255028025967,"efl-rule=perfollower,efl-q=0.99"
+A3_auto,6,4,"gist1m/R50(qps x0.974, recall -0.43pt);gist1m/S50(qps x0.971, recall -0.03pt)",0.8576204968538672,"efl-rule=perfollower,efl-q=0.99,auto-params=1"
+A4_repair,6,4,"sift1m/R50(qps x0.978, recall -0.02pt);gist1m/S50(qps x0.950, recall -0.37pt)",0.8292830712803255,"efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1"
+A5_skipexp_all,6,4,"sift1m/S50(qps x0.979, recall -0.16pt);gist1m/S50(qps x0.951, recall -0.24pt)",0.9370953523689405,"efl-rule=perfollower,efl-q=0.99,auto-params=1,target-repair=1,skip-expansion=1"
